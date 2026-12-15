@@ -1,0 +1,75 @@
+{
+  "tarih": "2026-12-15",
+  "arama_sayisi": 1,
+  "okunamayanlar": [
+    {
+      "kaynak": "CerModern",
+      "neden": "WebFetch açamadı: alan adı çözümlenemedi (ENOTFOUND) — bulut oturumunun ağ izinleri bu siteye erişime izin vermiyor"
+    },
+    {
+      "kaynak": "CSO Ada Ankara",
+      "neden": "WebFetch açamadı: alan adı çözümlenemedi (ENOTFOUND) — bulut oturumunun ağ izinleri bu siteye erişime izin vermiyor"
+    },
+    {
+      "kaynak": "Devlet Opera ve Balesi",
+      "neden": "WebFetch açamadı: alan adı çözümlenemedi (ENOTFOUND) — bulut oturumunun ağ izinleri bu siteye erişime izin vermiyor"
+    },
+    {
+      "kaynak": "Devlet Tiyatroları",
+      "neden": "WebFetch açamadı: alan adı çözümlenemedi (ENOTFOUND) — bulut oturumunun ağ izinleri bu siteye erişime izin vermiyor"
+    },
+    {
+      "kaynak": "Goethe-Institut Ankara",
+      "neden": "WebFetch açamadı: alan adı çözümlenemedi (ENOTFOUND) — bulut oturumunun ağ izinleri bu siteye erişime izin vermiyor"
+    },
+    {
+      "kaynak": "Institut français Ankara",
+      "neden": "WebFetch açamadı: alan adı çözümlenemedi (ENOTFOUND) — bulut oturumunun ağ izinleri bu siteye erişime izin vermiyor"
+    },
+    {
+      "kaynak": "Çankaya Belediyesi",
+      "neden": "denenmedi: önceki tüm siteler aynı ağ engeliyle (ENOTFOUND) açılmadı, WebFetch bu oturumda hiçbir dış siteye erişemiyor"
+    },
+    {
+      "kaynak": "TÜBİTAK duyuruları",
+      "neden": "WebFetch açamadı: alan adı çözümlenemedi (ENOTFOUND) — bulut oturumunun ağ izinleri bu siteye erişime izin vermiyor"
+    },
+    {
+      "kaynak": "Ulusal Ajans (Erasmus+)",
+      "neden": "denenmedi: önceki tüm siteler aynı ağ engeliyle (ENOTFOUND) açılmadı, WebFetch bu oturumda hiçbir dış siteye erişemiyor"
+    },
+    {
+      "kaynak": "Hacettepe duyuruları",
+      "neden": "denenmedi: önceki tüm siteler aynı ağ engeliyle (ENOTFOUND) açılmadı, WebFetch bu oturumda hiçbir dış siteye erişemiyor"
+    },
+    {
+      "kaynak": "Hacettepe EEM bölümü",
+      "neden": "denenmedi: önceki tüm siteler aynı ağ engeliyle (ENOTFOUND) açılmadı, WebFetch bu oturumda hiçbir dış siteye erişemiyor"
+    },
+    {
+      "kaynak": "Ankara Üniversitesi duyuruları",
+      "neden": "denenmedi: önceki tüm siteler aynı ağ engeliyle (ENOTFOUND) açılmadı, WebFetch bu oturumda hiçbir dış siteye erişemiyor"
+    },
+    {
+      "kaynak": "Teknofest yarışmaları",
+      "neden": "denenmedi: önceki tüm siteler aynı ağ engeliyle (ENOTFOUND) açılmadı, WebFetch bu oturumda hiçbir dış siteye erişemiyor"
+    },
+    {
+      "kaynak": "Hacettepe Teknokent",
+      "neden": "denenmedi: önceki tüm siteler aynı ağ engeliyle (ENOTFOUND) açılmadı, WebFetch bu oturumda hiçbir dış siteye erişemiyor"
+    },
+    {
+      "kaynak": "Ankara Üniversitesi Teknokent",
+      "neden": "denenmedi: önceki tüm siteler aynı ağ engeliyle (ENOTFOUND) açılmadı, WebFetch bu oturumda hiçbir dış siteye erişemiyor"
+    },
+    {
+      "kaynak": "ODTÜ Teknokent",
+      "neden": "denenmedi: önceki tüm siteler aynı ağ engeliyle (ENOTFOUND) açılmadı, WebFetch bu oturumda hiçbir dış siteye erişemiyor"
+    },
+    {
+      "kaynak": "Gazi Teknopark",
+      "neden": "denenmedi: önceki tüm siteler aynı ağ engeliyle (ENOTFOUND) açılmadı, WebFetch bu oturumda hiçbir dış siteye erişemiyor"
+    }
+  ],
+  "ilanlar": []
+}

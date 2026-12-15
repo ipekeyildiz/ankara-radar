@@ -31,8 +31,15 @@ ihtimalle `ENOTFOUND` hatası verir. Bu bir sorun değil, sistem buna göre kuru
    - `dosya` doluysa o `.txt` dosyasını oku. Profile uyan, hâlâ geçerli ilanları çıkar.
      Metindeki linkler "yazı (adres)" biçimindedir; ilanın kendi adresini `link` alanına yaz.
      Kaynağın adını `kaynak`, sayfanın adresini `kaynak_url` alanına yaz.
-   - `dosya` boşsa (`hata` doluysa) kaynağı `okunamayanlar` listesine `hata` metniyle ekle.
-     Sessizce atlama. Bu kaynak için uygunsa tek bir WebSearch ile güncel duyurularını arayabilirsin.
+   - Dosya okunduğu halde içinde şu an geçerli ilan yoksa bu bir sorun değildir: o kaynaktan
+     ilan çıkarma, `okunamayanlar`a da **yazma**.
+   - `dosya` boşsa (`hata` doluysa) önce o kaynağın güncel duyurularını/etkinliklerini **bir**
+     WebSearch ile ara (ör. "CerModern sergi Aralık 2026"). Aramadan ilan çıkarabildiysen
+     `okunamayanlar`a yazma. Arama da işe yaramadıysa kaynağı `okunamayanlar`a kısa bir
+     nedenle ekle (ör. "site açılmadı, arama da sonuç vermedi").
+3. `kaynaklar.py` içindeki `ARAMA_ILE_TARANAN` listesindeki her site için `arama` metniyle
+   **bir** WebSearch yap ve bulduğun güncel ilanları ekle (`kaynak`: sitenin adı). Bu siteler
+   otomatik okumayı engelliyor; bunları `okunamayanlar`a yazma. Bu aramalar 40'lık bütçeye dahil.
 
 ## 2. Web araması
 

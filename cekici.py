@@ -80,3 +80,67 @@ def kisalt(metin: str) -> tuple[str, bool]:
     if len(metin) <= EN_FAZLA_METIN:
         return metin, False
     return metin[:EN_FAZLA_METIN], True
+
+
+# ---------------------------------------------------------------------------
+# Gerçek tarayıcıyla okuma (yedek yol)
+#   Bazı siteler içeriğini JavaScript ile yüklüyor, bazılarının sertifika zinciri eksik.
+#   Düz okuma başarısız olunca sayfa, görünmez bir Chromium tarayıcısında açılıp okunur.
+#   Playwright kurulu değilse bu adım sessizce atlanır.
+# ---------------------------------------------------------------------------
+TARAYICI_BEKLEME_MS = 4000  # sayfa yüklendikten sonra JavaScript'in içeriği getirmesi için bekleme
+
+
+def tarayici_ile_oku(urller: list[str]) -> dict[str, tuple[str | None, str | None]]:
+    """Adres listesini tek bir tarayıcıyla sırayla açar. Dönüş: {url: (metin, hata)}."""
+    sonuc: dict[str, tuple[str | None, str | None]] = {}
+    if not urller:
+        return sonuc
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return {u: (None, "tarayıcı yedeği kurulu değil") for u in urller}
+    with sync_playwright() as p:
+        tarayici = p.chromium.launch()
+        # Yalnızca herkese açık sayfaları okuyoruz; eksik sertifika zinciri okumayı engellemesin.
+        baglam = tarayici.new_context(locale="tr-TR", ignore_https_errors=True,
+                                      user_agent=TARAYICI_BASLIKLARI["User-Agent"])
+        for url in urller:
+            sayfa = baglam.new_page()
+            try:
+                yanit = sayfa.goto(url, wait_until="load", timeout=45_000)
+                sayfa.wait_for_timeout(TARAYICI_BEKLEME_MS)
+                if yanit is not None and yanit.status >= 400:
+                    sonuc[url] = (None, f"site {yanit.status} hatası verdi")
+                else:
+                    metin = html_to_metin(sayfa.content(), sayfa.url)
+                    if len(metin) < EN_AZ_METIN:
+                        sonuc[url] = (None, "sayfa tarayıcıyla da boş geldi")
+                    else:
+                        sonuc[url] = (metin, None)
+            except Exception as e:  # zaman aşımı, adres bulunamadı vb.
+                sonuc[url] = (None, f"tarayıcıyla da açılamadı ({str(e).splitlines()[0][:80]})")
+            finally:
+                sayfa.close()
+        tarayici.close()
+    return sonuc
+
+
+def toplu_oku(urller: list[str], es_zamanli: int = 6,
+              hep_tarayici: set[str] | None = None) -> dict[str, tuple[str | None, str | None]]:
+    """Önce hızlı düz okuma; olmayanları (ve hep_tarayici'dakileri) tarayıcıyla okur."""
+    from concurrent.futures import ThreadPoolExecutor
+    urller = list(dict.fromkeys(urller))
+    hep_tarayici = hep_tarayici or set()
+    with ThreadPoolExecutor(max_workers=es_zamanli) as havuz:
+        sonuc = dict(zip(urller, havuz.map(sayfa_oku, urller)))
+    tekrar = [u for u, (metin, hata) in sonuc.items()
+              if u in hep_tarayici or (not metin and "404" not in (hata or ""))]
+    for url, (metin, hata) in tarayici_ile_oku(tekrar).items():
+        if metin:
+            sonuc[url] = (metin, None)
+        elif sonuc[url][0]:
+            pass  # tarayıcı başarısız ama düz okuma bir şey getirmişti: onu koru
+        elif hata != "tarayıcı yedeği kurulu değil":
+            sonuc[url] = (None, f"{sonuc[url][1]}; {hata}")
+    return sonuc

@@ -6,7 +6,7 @@ Mesajın sırası:
   1. 🔥 Bu hafta kaçırma  (7 gün içindeki son başvuru / bilet satışı / sergi son günü / etkinlik)
   2. Beş bölüm, her birinden en fazla 5 ilan (yalnızca tarihi olanlar); boş bölümler tek satırda
   3. 📌 Tarihi belli değil — katlanır kutu
-  4. ⚠️ Okunamayan kaynaklar — katlanır kutu
+  4. ⚠️ Okunamayan kaynaklar — tek satır, yalnızca adlar
   5. Dipnot: işaretlerin anlamı ve istatistik
 """
 import html
@@ -62,7 +62,7 @@ def _siralama_anahtari(ilan: dict, bugun: date):
 #   • Her ilan 2 satır: başlık (tıklanabilir) + tek satır ayrıntı
 #   • Kalan gün sayısı yazılır ("12 gün kaldı"), yıl yalnızca uzak tarihlerde yazılır
 #   • Doğrulanamayan tarih kısa bir "⚠︎" ile işaretlenir; anlamı mesajın sonunda bir kez açıklanır
-#   • Az önemli kısımlar (tarihsizler, okunamayanlar) katlanır kutuda: dokununca açılır
+#   • Tarihsizler katlanır kutuda (dokununca açılır); okunamayan kaynaklar tek kısa satırda
 # ---------------------------------------------------------------------------
 KISA_ALAN = {
     "son_basvuru": "Son başvuru",
@@ -181,11 +181,14 @@ def telegram_metni(ilanlar: list[dict], bugun: date, okunamayanlar: list[tuple[s
         bloklar.append(f"📌 <b>Tarihi belli değil</b>  <i>({len(tarihsiz)}, açmak için dokun)</i>\n"
                        f"<blockquote expandable>" + "\n".join(satirlar) + "</blockquote>")
 
-    # 4. Okunamayan kaynaklar — katlanır kutu
+    # 4. Okunamayan kaynaklar — tek kısa satır (ayrıntısı veri/son_calisma.json'da)
     if okunamayanlar:
-        bloklar.append(f"⚠️ <b>Okunamayan kaynaklar</b>  <i>({len(okunamayanlar)}, açmak için dokun)</i>\n"
-                       "<blockquote expandable>" + "\n".join(
-                           f"• <b>{e(ad)}</b>: {e(neden)}" for ad, neden in okunamayanlar) + "</blockquote>")
+        kritik = [f"<b>{e(ad)}</b>: {e(neden)}" for ad, neden in okunamayanlar if ad.startswith("⛔")]
+        adlar = [e(ad) for ad, _ in okunamayanlar if not ad.startswith("⛔")]
+        if kritik:
+            bloklar.append("\n".join(kritik))
+        if adlar:
+            bloklar.append(f"<i>⚠️ Bu hafta okunamadı: {', '.join(adlar)}</i>")
 
     # 5. Dipnot
     dipnot = []

@@ -34,7 +34,9 @@ jobs:
           cache: pip
 
       - name: Kütüphaneleri kur
-        run: pip install -r requirements.txt
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
 
       - name: En yeni tarama dosyasını işle ve Telegram'a gönder
         env:

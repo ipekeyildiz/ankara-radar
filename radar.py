@@ -26,7 +26,6 @@ import argparse
 import json
 import os
 import sys
-from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -68,8 +67,7 @@ def tarihleri_dogrula(ilanlar: list[dict]) -> None:
     """Her ilanın linkini (ve varsa kaynak sayfasını) açıp tarihleri sayfa metninde arar."""
     adresler = {u for i in ilanlar for u in (i.get("link"), i.get("kaynak_url")) if u}
     log(f"Tarih doğrulaması için {len(adresler)} sayfa açılıyor…")
-    with ThreadPoolExecutor(max_workers=8) as havuz:
-        metinler = dict(zip(adresler, havuz.map(lambda u: cekici.sayfa_oku(u)[0], adresler)))
+    metinler = {u: m for u, (m, _) in cekici.toplu_oku(list(adresler), es_zamanli=8).items()}
     acilamayan = sum(1 for m in metinler.values() if not m)
     log(f"  {len(adresler) - acilamayan} sayfa açıldı, {acilamayan} sayfa açılamadı")
     for ilan in ilanlar:
@@ -162,8 +160,9 @@ def sayfalari_indir() -> int:
     SAYFA_KLASORU.mkdir(parents=True, exist_ok=True)
     for eski in SAYFA_KLASORU.glob("*.txt"):
         eski.unlink()
-    with ThreadPoolExecutor(max_workers=6) as havuz:
-        sonuclar = list(havuz.map(lambda k: cekici.sayfa_oku(k["url"]), KAYNAKLAR))
+    okunan = cekici.toplu_oku([k["url"] for k in KAYNAKLAR],
+                              hep_tarayici={k["url"] for k in KAYNAKLAR if k.get("tarayici")})
+    sonuclar = [okunan[k["url"]] for k in KAYNAKLAR]
     durum = {"tarih": bugun().isoformat(),
              "zaman": datetime.now(ISTANBUL).isoformat(timespec="minutes"), "kaynaklar": []}
     for k, (metin, hata) in zip(KAYNAKLAR, sonuclar):
@@ -188,8 +187,9 @@ def sayfalari_indir() -> int:
 
 def sadece_kaynaklar() -> int:
     okunamayan = 0
+    sonuc = cekici.toplu_oku([k["url"] for k in KAYNAKLAR])
     for k in KAYNAKLAR:
-        metin, hata = cekici.sayfa_oku(k["url"])
+        metin, hata = sonuc[k["url"]]
         if hata:
             okunamayan += 1
             log(f"✗ {k['ad']}: {hata}")

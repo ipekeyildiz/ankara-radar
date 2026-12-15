@@ -1,6 +1,6 @@
 {
   "tarih": "2026-12-16",
-  "zaman": "2026-12-16T00:09+03:00",
+  "zaman": "2026-12-16T01:07+03:00",
   "kaynaklar": [
     {
       "ad": "CerModern",
@@ -11,33 +11,28 @@
       "kisaltildi": false
     },
     {
-      "ad": "CSO Ada Ankara",
-      "url": "https://www.cso.gov.tr/",
+      "ad": "CSO Ada Ankara konserleri",
+      "url": "https://cso.ktb.gov.tr/TR-326525/2026---2027-denizbank-konserleri.html",
       "bolum": "sanat",
-      "dosya": null,
-      "hata": "sitenin güvenlik sertifikası doğrulanamadı"
-    },
-    {
-      "ad": "Devlet Opera ve Balesi",
-      "url": "https://www.operabale.gov.tr/",
-      "bolum": "sanat",
-      "dosya": "devlet-opera-ve-balesi.txt",
+      "dosya": "cso-ada-ankara-konserleri.txt",
       "hata": null,
       "kisaltildi": false
     },
     {
-      "ad": "Devlet Tiyatroları",
-      "url": "https://www.devlettiyatrolari.gov.tr/",
+      "ad": "Devlet Opera ve Balesi programı",
+      "url": "https://www.operabale.gov.tr/tr/program",
       "bolum": "sanat",
-      "dosya": null,
-      "hata": "bağlantı kurulamadı (ConnectionError)"
+      "dosya": "devlet-opera-ve-balesi-programi.txt",
+      "hata": null,
+      "kisaltildi": false
     },
     {
-      "ad": "Goethe-Institut Ankara",
-      "url": "https://www.goethe.de/ins/tr/tr/sta/ank/ver.cfm",
+      "ad": "Devlet Tiyatroları programı",
+      "url": "https://www.devtiyatro.gov.tr/genel-program",
       "bolum": "sanat",
-      "dosya": null,
-      "hata": "site 403 hatası verdi"
+      "dosya": "devlet-tiyatrolari-programi.txt",
+      "hata": null,
+      "kisaltildi": false
     },
     {
       "ad": "Institut français Ankara",
@@ -56,6 +51,22 @@
       "kisaltildi": false
     },
     {
+      "ad": "Ankara Büyükşehir etkinlikleri",
+      "url": "https://www.ankara.bel.tr/etkinlikler",
+      "bolum": "sanat",
+      "dosya": "ankara-buyuksehir-etkinlikleri.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "Biletinial Ankara konserleri",
+      "url": "https://www.biletinial.com/tr-tr/muzik/ankara",
+      "bolum": "sanat",
+      "dosya": "biletinial-ankara-konserleri.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
       "ad": "TÜBİTAK duyuruları",
       "url": "https://tubitak.gov.tr/tr/duyuru",
       "bolum": "firsat",
@@ -67,14 +78,15 @@
       "ad": "Ulusal Ajans (Erasmus+)",
       "url": "https://www.ua.gov.tr/",
       "bolum": "firsat",
-      "dosya": null,
-      "hata": "sitenin güvenlik sertifikası doğrulanamadı"
+      "dosya": "ulusal-ajans--erasmus.txt",
+      "hata": null,
+      "kisaltildi": false
     },
     {
-      "ad": "Hacettepe duyuruları",
-      "url": "https://www.hacettepe.edu.tr/duyurular/",
+      "ad": "Hacettepe güncel duyurular",
+      "url": "https://www.hacettepe.edu.tr/duyurular/guncel-duyurular",
       "bolum": "firsat",
-      "dosya": "hacettepe-duyurulari.txt",
+      "dosya": "hacettepe-guncel-duyurular.txt",
       "hata": null,
       "kisaltildi": false
     },
@@ -87,17 +99,34 @@
       "kisaltildi": false
     },
     {
-      "ad": "Ankara Üniversitesi duyuruları",
-      "url": "https://www.ankara.edu.tr/duyurular",
+      "ad": "Ankara Üniversitesi kurum dışı duyurular",
+      "url": "https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/1",
       "bolum": "firsat",
-      "dosya": null,
-      "hata": "sayfa neredeyse boş geldi (içerik JavaScript ile yükleniyor olabilir)"
+      "dosya": "ankara-universitesi-kurum-disi-duyurular.txt",
+      "hata": null,
+      "kisaltildi": false
     },
     {
       "ad": "Teknofest yarışmaları",
       "url": "https://www.teknofest.org/tr/competitions/",
       "bolum": "yarisma",
       "dosya": "teknofest-yarismalari.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "Youthall etkinlikleri",
+      "url": "https://www.youthall.com/tr/events/",
+      "bolum": "egitim",
+      "dosya": "youthall-etkinlikleri.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "Anbean Kampüs etkinlikleri",
+      "url": "https://anbeankampus.co/etkinlikler/",
+      "bolum": "bulusma",
+      "dosya": "anbean-kampus-etkinlikleri.txt",
       "hata": null,
       "kisaltildi": false
     },
@@ -129,8 +158,9 @@
       "ad": "Gazi Teknopark",
       "url": "https://www.gaziteknopark.com.tr/",
       "bolum": "bulusma",
-      "dosya": null,
-      "hata": "sayfa neredeyse boş geldi (içerik JavaScript ile yükleniyor olabilir)"
+      "dosya": "gazi-teknopark.txt",
+      "hata": null,
+      "kisaltildi": false
     }
   ]
 }

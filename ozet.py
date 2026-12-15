@@ -2,10 +2,12 @@
 ÖZET — haftalık Telegram mesajını ve ekteki tam listeyi (HTML dosyası) hazırlar ve gönderir.
 
 Mesajın sırası:
+  0. Başlık + tek satır özet (kaç ilan, kaç yeni, kaçının son günü bu hafta)
   1. 🔥 Bu hafta kaçırma  (7 gün içindeki son başvuru / bilet satışı / sergi son günü / etkinlik)
-  2. Beş bölüm, her birinden en fazla 5 ilan (yalnızca tarihi olanlar)
-  3. 📌 Tarihi belli değil: tarihsiz ilanların tek satırlık listesi
-  4. ⚠️ Okunamayan kaynaklar ve haftanın istatistiği
+  2. Beş bölüm, her birinden en fazla 5 ilan (yalnızca tarihi olanlar); boş bölümler tek satırda
+  3. 📌 Tarihi belli değil — katlanır kutu
+  4. ⚠️ Okunamayan kaynaklar — katlanır kutu
+  5. Dipnot: işaretlerin anlamı ve istatistik
 """
 import html
 import os
@@ -37,13 +39,6 @@ def tarih_yaz(iso: str, gun_adi: bool = False) -> str:
     return f"{metin} {GUNLER[t.weekday()]}" if gun_adi else metin
 
 
-def _tarih_satiri(ilan: dict, alan: str, gun_adi: bool = False) -> str:
-    metin = f"{ALAN_ADI[alan]}: {tarih_yaz(ilan[alan], gun_adi)}"
-    if alan in ilan.get("dogrulanamadi", []):
-        metin += " (doğrulanamadı)"
-    return metin
-
-
 def tarihli_mi(ilan: dict) -> bool:
     """İlanda son başvuru / etkinlik / sergi bitişi / bilet satışı tarihlerinden en az biri var mı?"""
     return any(ilan.get(a) for a in ALAN_ADI)
@@ -62,81 +57,146 @@ def _siralama_anahtari(ilan: dict, bugun: date):
     return (not yeni, min(gelecek) if gelecek else "9999")
 
 
-def _ilan_blogu(ilan: dict, bugun: date, vurgulu_alan: str | None = None) -> str:
+# ---------------------------------------------------------------------------
+# Telegram mesajı — sade biçim
+#   • Her ilan 2 satır: başlık (tıklanabilir) + tek satır ayrıntı
+#   • Kalan gün sayısı yazılır ("12 gün kaldı"), yıl yalnızca uzak tarihlerde yazılır
+#   • Doğrulanamayan tarih kısa bir "⚠︎" ile işaretlenir; anlamı mesajın sonunda bir kez açıklanır
+#   • Az önemli kısımlar (tarihsizler, okunamayanlar) katlanır kutuda: dokununca açılır
+# ---------------------------------------------------------------------------
+KISA_ALAN = {
+    "son_basvuru": "Son başvuru",
+    "bilet_satis": "Bilet satışı",
+    "sergi_bitis": "Sergi son gün",
+    "etkinlik_tarihi": "Etkinlik",
+}
+UZUN_GUNLER = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
+UZUN_AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos",
+              "Eylül", "Ekim", "Kasım", "Aralık"]
+DOGRULANAMADI = "⚠︎"
+
+
+def _kisa_tarih(iso: str, bugun: date) -> str:
+    t = date.fromisoformat(iso)
+    metin = f"{t.day} {AYLAR[t.month - 1]}"
+    return metin + (f" {t.year}" if (t - bugun).days > 300 else "")
+
+
+def _kalan(iso: str, bugun: date) -> str:
+    gun = (date.fromisoformat(iso) - bugun).days
+    if gun == 0:
+        return "bugün"
+    if gun == 1:
+        return "yarın"
+    return f"{gun} gün kaldı" if 0 < gun <= 45 else ""
+
+
+def _kisalt(metin: str | None, n: int = 32) -> str | None:
+    if not metin:
+        return None
+    return metin if len(metin) <= n else metin[: n - 1].rstrip() + "…"
+
+
+def _baslik_satiri(ilan: dict, bugun: date, on_ek: str = "•") -> str:
     e = html.escape
-    bas = "🆕 " if ilan.get("ilk_gorulme") == bugun.isoformat() else ""
-    satirlar = [f"{bas}<b>{e(ilan['baslik'])}</b>"]
-    if ilan.get("ankara_disi"):
-        satirlar.append("📍 <i>Ankara dışı ama değerli</i>")
-    tarihler = []
+    yeni = " 🆕" if ilan.get("ilk_gorulme") == bugun.isoformat() else ""
+    disari = " 📍" if ilan.get("ankara_disi") else ""
+    return f'{on_ek} <a href="{e(ilan["link"], quote=True)}"><b>{e(ilan["baslik"])}</b></a>{yeni}{disari}'
+
+
+def _ayrinti_satiri(ilan: dict, bugun: date, sadece_alan: str | None = None) -> str:
+    parcalar = []
+    gelecek = sorted((ilan[a], a) for a in ALAN_ADI if ilan.get(a) and ilan[a] >= bugun.isoformat())
+    ilk = gelecek[0][1] if gelecek else None
     for alan in ALAN_ADI:
-        if ilan.get(alan) and (vurgulu_alan is None or alan == vurgulu_alan):
-            tarihler.append(_tarih_satiri(ilan, alan, gun_adi=vurgulu_alan is not None))
-    if not tarihler and vurgulu_alan is None:
-        tarihler.append("Tarih: belirtilmemiş")
-    bilgi = tarihler + [x for x in [ilan.get("yer"), ilan.get("ucret")] if x]
-    satirlar.append(e(" · ".join(bilgi)))
-    satirlar.append(f'<a href="{e(ilan["link"], quote=True)}">İlana git</a> · kod: <code>{ilan["id"]}</code>')
-    return "\n".join(satirlar)
+        if not ilan.get(alan) or (sadece_alan and alan != sadece_alan):
+            continue
+        p = f"{KISA_ALAN[alan]} {_kisa_tarih(ilan[alan], bugun)}"
+        if alan in ilan.get("dogrulanamadi", []):
+            p += f" {DOGRULANAMADI}"
+        if alan == ilk and not sadece_alan and _kalan(ilan[alan], bugun):
+            p += f" ({_kalan(ilan[alan], bugun)})"
+        parcalar.append(p)
+    parcalar += [x for x in [_kisalt(ilan.get("yer")), _kisalt(ilan.get("ucret"), 28)] if x]
+    return "      " + html.escape(" · ".join(parcalar))
 
 
 def telegram_metni(ilanlar: list[dict], bugun: date, okunamayanlar: list[tuple[str, str]],
                    istatistik: dict) -> list[str]:
     """Mesajı parçalar halinde döndürür (her parça Telegram sınırının altında)."""
-    bloklar: list[str] = [f"📡 <b>Ankara Radar</b> — {tarih_yaz(bugun.isoformat())}"]
+    e = html.escape
+    acil = sorted(((y, i) for i in ilanlar if (y := _yakin_tarih(i, bugun))), key=lambda x: x[0][0])
+    acil_idler = {i["id"] for _, i in acil}
+    tarihsiz = [i for i in ilanlar if not tarihli_mi(i)]
+    yeni_sayi = sum(1 for i in ilanlar if i.get("ilk_gorulme") == bugun.isoformat())
+
+    # Başlık ve tek satırlık özet
+    ozet_satiri = [f"{len(ilanlar)} ilan", f"{yeni_sayi} yeni"]
+    if acil:
+        ozet_satiri.append(f"{len(acil)} tanesinin son günü bu hafta")
+    bloklar = [f"📡 <b>Ankara Radar</b>\n{bugun.day} {UZUN_AYLAR[bugun.month - 1]} "
+               f"{UZUN_GUNLER[bugun.weekday()]} · " + " · ".join(ozet_satiri)]
 
     # 1. Bu hafta kaçırma
-    acil = []
-    for ilan in ilanlar:
-        yakin = _yakin_tarih(ilan, bugun)
-        if yakin:
-            acil.append((yakin, ilan))
-    acil.sort(key=lambda x: x[0][0])
-    acil_idler = {i["id"] for _, i in acil}
-    bloklar.append("🔥 <b>BU HAFTA KAÇIRMA</b>")
     if acil:
-        bloklar += [_ilan_blogu(i, bugun, vurgulu_alan=alan) for (_, alan), i in acil]
+        satirlar = ["🔥 <b>BU HAFTA KAÇIRMA</b>"]
+        for (tarih, alan), i in acil:
+            t = date.fromisoformat(tarih)
+            ne_zaman = _kalan(tarih, bugun).capitalize() if (t - bugun).days <= 1 else UZUN_GUNLER[t.weekday()]
+            satirlar.append(_baslik_satiri(i, bugun, on_ek=f"⏰ <b>{ne_zaman}</b> ·"))
+            satirlar.append(_ayrinti_satiri(i, bugun, sadece_alan=alan))
+        bloklar.append("\n".join(satirlar))
     else:
-        bloklar.append("Önümüzdeki 7 günde son tarihi olan ilan yok.")
+        bloklar.append("🔥 <b>BU HAFTA KAÇIRMA</b>\nÖnümüzdeki 7 günde son tarih yok. 🙂")
 
-    # 2. Bölümler
+    # 2. Bölümler (yalnızca tarihi olanlar; boş bölüm tek satır)
+    bos = []
     for kod, bolum in ayarlar.BOLUMLER.items():
-        bu_bolum = [i for i in ilanlar
-                    if i.get("bolum") == kod and i["id"] not in acil_idler and tarihli_mi(i)]
-        bu_bolum.sort(key=lambda i: _siralama_anahtari(i, bugun))
-        bloklar.append(f"<b>{bolum['ad']}</b> ({len(bu_bolum)})")
-        if not bu_bolum:
-            bloklar.append("Şu an bu bölümde (başka) ilan yok.")
-        bloklar += [_ilan_blogu(i, bugun) for i in bu_bolum[:BOLUM_BASINA]]
-        if len(bu_bolum) > BOLUM_BASINA:
-            bloklar.append(f"<i>+{len(bu_bolum) - BOLUM_BASINA} ilan daha → ekteki dosyada</i>")
+        bu = [i for i in ilanlar if i.get("bolum") == kod and i["id"] not in acil_idler and tarihli_mi(i)]
+        if not bu:
+            bos.append(bolum["ad"])
+            continue
+        bu.sort(key=lambda i: _siralama_anahtari(i, bugun))
+        satirlar = [f"<b>{bolum['ad']}</b>  <i>({len(bu)})</i>"]
+        for i in bu[:BOLUM_BASINA]:
+            satirlar.append(_baslik_satiri(i, bugun))
+            satirlar.append(_ayrinti_satiri(i, bugun))
+        if len(bu) > BOLUM_BASINA:
+            satirlar.append(f"<i>   +{len(bu) - BOLUM_BASINA} ilan daha ekteki dosyada</i>")
+        bloklar.append("\n".join(satirlar))
+    if bos:
+        bloklar.append("<i>Bu hafta tarihli ilan yok: " + e(", ".join(bos)) + "</i>")
 
-    # 3. Tarihi belli olmayanlar: kısa, tek satırlık liste
-    tarihsiz = [i for i in ilanlar if not tarihli_mi(i)]
+    # 3. Tarihi belli değil — katlanır kutu
     if tarihsiz:
         sira = list(ayarlar.BOLUMLER)
         tarihsiz.sort(key=lambda i: (i.get("ilk_gorulme") != bugun.isoformat(), sira.index(i["bolum"])))
         satirlar = []
         for i in tarihsiz[:TARIHSIZ_SINIR]:
             simge = ayarlar.BOLUMLER[i["bolum"]]["ad"].split()[0]
-            yeni = "🆕 " if i.get("ilk_gorulme") == bugun.isoformat() else ""
             disari = " 📍" if i.get("ankara_disi") else ""
-            satirlar.append(f'• {simge} {yeni}<a href="{html.escape(i["link"], quote=True)}">'
-                            f'{html.escape(i["baslik"])}</a>{disari}')
+            satirlar.append(f'{simge} <a href="{e(i["link"], quote=True)}">{e(i["baslik"])}</a>{disari}')
         if len(tarihsiz) > TARIHSIZ_SINIR:
-            satirlar.append(f"<i>+{len(tarihsiz) - TARIHSIZ_SINIR} ilan daha → ekteki dosyada</i>")
-        bloklar.append(f"📌 <b>Tarihi belli değil</b> ({len(tarihsiz)})\n" + "\n".join(satirlar))
+            satirlar.append(f"+{len(tarihsiz) - TARIHSIZ_SINIR} ilan daha ekteki dosyada")
+        bloklar.append(f"📌 <b>Tarihi belli değil</b>  <i>({len(tarihsiz)}, açmak için dokun)</i>\n"
+                       f"<blockquote expandable>" + "\n".join(satirlar) + "</blockquote>")
 
-    # 4. Sorunlar ve istatistik
+    # 4. Okunamayan kaynaklar — katlanır kutu
     if okunamayanlar:
-        bloklar.append("⚠️ <b>Okunamayan kaynaklar</b>\n" + "\n".join(
-            f"• {html.escape(ad)} — {html.escape(neden)}" for ad, neden in okunamayanlar))
-    bloklar.append(
-        f"🔎 {istatistik['yeni']} yeni ilan, {istatistik['toplam']} aktif ilan, "
-        f"{istatistik['arsiv']} ilan arşive gitti, {istatistik['arama']} web araması."
-    )
+        bloklar.append(f"⚠️ <b>Okunamayan kaynaklar</b>  <i>({len(okunamayanlar)}, açmak için dokun)</i>\n"
+                       "<blockquote expandable>" + "\n".join(
+                           f"• <b>{e(ad)}</b>: {e(neden)}" for ad, neden in okunamayanlar) + "</blockquote>")
 
-    # Parçalara böl
+    # 5. Dipnot
+    dipnot = []
+    if any(i.get("dogrulanamadi") for i in ilanlar):
+        dipnot.append(f"{DOGRULANAMADI} = tarih ilan sayfasında doğrulanamadı, başvurmadan önce kontrol et")
+    dipnot.append("📍 = Ankara dışı ama değerli · 🆕 = bu hafta eklendi")
+    dipnot.append(f"🔎 {istatistik['arama']} web araması · {istatistik['arsiv']} ilan arşive gitti · "
+                  "tam liste ekteki dosyada")
+    bloklar.append("<i>" + e("\n".join(dipnot)) + "</i>")
+
+    # Parçalara böl (bir blok hiçbir zaman ikiye bölünmez)
     parcalar, simdiki = [], ""
     for blok in bloklar:
         if len(simdiki) + len(blok) + 2 > TELEGRAM_SINIR and simdiki:

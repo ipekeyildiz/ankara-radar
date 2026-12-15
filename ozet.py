@@ -3,8 +3,9 @@
 
 Mesajın sırası:
   1. 🔥 Bu hafta kaçırma  (7 gün içindeki son başvuru / bilet satışı / sergi son günü / etkinlik)
-  2. Beş bölüm, her birinden en fazla 5 ilan
-  3. ⚠️ Okunamayan kaynaklar ve haftanın istatistiği
+  2. Beş bölüm, her birinden en fazla 5 ilan (yalnızca tarihi olanlar)
+  3. 📌 Tarihi belli değil: tarihsiz ilanların tek satırlık listesi
+  4. ⚠️ Okunamayan kaynaklar ve haftanın istatistiği
 """
 import html
 import os
@@ -16,6 +17,7 @@ import requests
 import ayarlar
 
 BOLUM_BASINA = 5
+TARIHSIZ_SINIR = 12  # "Tarihi belli değil" listesinde Telegram'da gösterilecek en fazla ilan
 TELEGRAM_SINIR = 3900  # Telegram'ın 4096 karakter sınırının biraz altı
 
 AYLAR = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"]
@@ -40,6 +42,11 @@ def _tarih_satiri(ilan: dict, alan: str, gun_adi: bool = False) -> str:
     if alan in ilan.get("dogrulanamadi", []):
         metin += " (doğrulanamadı)"
     return metin
+
+
+def tarihli_mi(ilan: dict) -> bool:
+    """İlanda son başvuru / etkinlik / sergi bitişi / bilet satışı tarihlerinden en az biri var mı?"""
+    return any(ilan.get(a) for a in ALAN_ADI)
 
 
 def _yakin_tarih(ilan: dict, bugun: date, gun: int = 7) -> tuple[str, str] | None:
@@ -94,7 +101,8 @@ def telegram_metni(ilanlar: list[dict], bugun: date, okunamayanlar: list[tuple[s
 
     # 2. Bölümler
     for kod, bolum in ayarlar.BOLUMLER.items():
-        bu_bolum = [i for i in ilanlar if i.get("bolum") == kod and i["id"] not in acil_idler]
+        bu_bolum = [i for i in ilanlar
+                    if i.get("bolum") == kod and i["id"] not in acil_idler and tarihli_mi(i)]
         bu_bolum.sort(key=lambda i: _siralama_anahtari(i, bugun))
         bloklar.append(f"<b>{bolum['ad']}</b> ({len(bu_bolum)})")
         if not bu_bolum:
@@ -103,7 +111,23 @@ def telegram_metni(ilanlar: list[dict], bugun: date, okunamayanlar: list[tuple[s
         if len(bu_bolum) > BOLUM_BASINA:
             bloklar.append(f"<i>+{len(bu_bolum) - BOLUM_BASINA} ilan daha → ekteki dosyada</i>")
 
-    # 3. Sorunlar ve istatistik
+    # 3. Tarihi belli olmayanlar: kısa, tek satırlık liste
+    tarihsiz = [i for i in ilanlar if not tarihli_mi(i)]
+    if tarihsiz:
+        sira = list(ayarlar.BOLUMLER)
+        tarihsiz.sort(key=lambda i: (i.get("ilk_gorulme") != bugun.isoformat(), sira.index(i["bolum"])))
+        satirlar = []
+        for i in tarihsiz[:TARIHSIZ_SINIR]:
+            simge = ayarlar.BOLUMLER[i["bolum"]]["ad"].split()[0]
+            yeni = "🆕 " if i.get("ilk_gorulme") == bugun.isoformat() else ""
+            disari = " 📍" if i.get("ankara_disi") else ""
+            satirlar.append(f'• {simge} {yeni}<a href="{html.escape(i["link"], quote=True)}">'
+                            f'{html.escape(i["baslik"])}</a>{disari}')
+        if len(tarihsiz) > TARIHSIZ_SINIR:
+            satirlar.append(f"<i>+{len(tarihsiz) - TARIHSIZ_SINIR} ilan daha → ekteki dosyada</i>")
+        bloklar.append(f"📌 <b>Tarihi belli değil</b> ({len(tarihsiz)})\n" + "\n".join(satirlar))
+
+    # 4. Sorunlar ve istatistik
     if okunamayanlar:
         bloklar.append("⚠️ <b>Okunamayan kaynaklar</b>\n" + "\n".join(
             f"• {html.escape(ad)} — {html.escape(neden)}" for ad, neden in okunamayanlar))
@@ -137,30 +161,40 @@ h1{{font-size:1.4em}} h2{{margin-top:2em;border-bottom:2px solid #eee;padding-bo
 .baslik{{font-weight:600}} .kucuk{{color:#555;font-size:.92em}} .uyari{{color:#b45309}}
 .etiket{{display:inline-block;font-size:.8em;padding:1px 7px;border-radius:6px;background:#eef;margin-right:4px}}
 </style></head><body><h1>📡 Ankara Radar — {tarih_yaz(bugun.isoformat())}</h1>"""]
-    for kod, bolum in ayarlar.BOLUMLER.items():
-        bu = sorted([i for i in ilanlar if i.get("bolum") == kod], key=lambda i: _siralama_anahtari(i, bugun))
-        parcalar.append(f"<h2>{e(bolum['ad'])} ({len(bu)})</h2>")
-        for i in bu:
-            etiketler = ""
-            if i.get("ilk_gorulme") == bugun.isoformat():
-                etiketler += '<span class="etiket">🆕 yeni</span>'
-            if i.get("ankara_disi"):
-                etiketler += '<span class="etiket">📍 Ankara dışı ama değerli</span>'
-            tarihler = []
-            for alan in ALAN_ADI:
-                if i.get(alan):
-                    t = e(f"{ALAN_ADI[alan]}: {tarih_yaz(i[alan])}")
-                    if alan in i.get("dogrulanamadi", []):
-                        t += ' <span class="uyari">(doğrulanamadı)</span>'
-                    tarihler.append(t)
-            ek = [e(x) for x in [i.get("yer"), i.get("ucret"), i.get("kimler")] if x]
-            parcalar.append(
-                f'<div class="ilan">{etiketler}<div class="baslik">{e(i["baslik"])}</div>'
-                f'<div>{e(i.get("aciklama", ""))}</div>'
+    def kart(i: dict) -> str:
+        etiketler = ""
+        if i.get("ilk_gorulme") == bugun.isoformat():
+            etiketler += '<span class="etiket">🆕 yeni</span>'
+        if i.get("ankara_disi"):
+            etiketler += '<span class="etiket">📍 Ankara dışı ama değerli</span>'
+        if not tarihli_mi(i):
+            etiketler += f'<span class="etiket">{e(ayarlar.BOLUMLER[i["bolum"]]["ad"])}</span>'
+        tarihler = []
+        for alan in ALAN_ADI:
+            if i.get(alan):
+                t = e(f"{ALAN_ADI[alan]}: {tarih_yaz(i[alan])}")
+                if alan in i.get("dogrulanamadi", []):
+                    t += ' <span class="uyari">(doğrulanamadı)</span>'
+                tarihler.append(t)
+        ek = [e(x) for x in [i.get("yer"), i.get("ucret"), i.get("kimler")] if x]
+        return (f'<div class="ilan">{etiketler}<div class="baslik">{e(i["baslik"])}</div>'
+                f'<div>{e(i.get("aciklama") or "")}</div>'
                 f'<div class="kucuk">{" · ".join(tarihler) or "Tarih belirtilmemiş"}</div>'
                 f'<div class="kucuk">{" · ".join(ek)}</div>'
                 f'<div class="kucuk"><a href="{e(i["link"], quote=True)}">İlana git</a> · '
-                f'kaynak: {e(i.get("kaynak", ""))} · kod: {i["id"]}</div></div>')
+                f'kaynak: {e(i.get("kaynak") or "")} · kod: {i["id"]}</div></div>')
+
+    for kod, bolum in ayarlar.BOLUMLER.items():
+        bu = sorted([i for i in ilanlar if i.get("bolum") == kod and tarihli_mi(i)],
+                    key=lambda i: _siralama_anahtari(i, bugun))
+        parcalar.append(f"<h2>{e(bolum['ad'])} ({len(bu)})</h2>")
+        parcalar += [kart(i) for i in bu]
+    tarihsiz = [i for i in ilanlar if not tarihli_mi(i)]
+    if tarihsiz:
+        sira = list(ayarlar.BOLUMLER)
+        tarihsiz.sort(key=lambda i: (i.get("ilk_gorulme") != bugun.isoformat(), sira.index(i["bolum"])))
+        parcalar.append(f"<h2>📌 Tarihi belli değil ({len(tarihsiz)})</h2>")
+        parcalar += [kart(i) for i in tarihsiz]
     parcalar.append("</body></html>")
     yol.parent.mkdir(exist_ok=True)
     yol.write_text("\n".join(parcalar), encoding="utf-8")

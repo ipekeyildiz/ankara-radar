@@ -1,0 +1,11 @@
+# Gizli anahtarlar — ASLA GitHub'a gitmemeli
+.env
+
+# Python sanal ortamı ve geçici dosyalar
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Her hafta üretilen HTML raporlar (Telegram'a ek olarak gidiyor)
+cikti/

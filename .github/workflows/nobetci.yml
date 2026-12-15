@@ -1,0 +1,27 @@
+# Çarşamba 20:30'da (İstanbul) bakar: Claude'un o günkü taraması geldi mi?
+# Gelmediyse Telegram'a uyarı gönderir — sistem sessizce susmasın diye.
+# GitHub saatleri UTC kullanır: İstanbul 20:30 = UTC 17:30.
+
+name: Nöbetçi
+
+on:
+  schedule:
+    - cron: "30 17 * * 3"   # 3 = çarşamba
+  workflow_dispatch: {}
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Bugünün taraması geldi mi?
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python radar.py --nobetci

@@ -1,0 +1,67 @@
+# Claude'un haftalık taraması (veri/ham/*.json) GitHub'a gelince çalışır:
+# tarihleri doğrular, ilanları birleştirir, arşivler ve özeti Telegram'a gönderir.
+# GitHub Actions herkese açık depolarda ücretsizdir.
+
+name: İşle ve Telegram'a gönder
+
+on:
+  push:
+    paths:
+      - "veri/ham/**.json"
+  workflow_dispatch: {}   # GitHub'da "Run workflow" düğmesiyle elle de çalıştırılabilsin
+
+permissions:
+  contents: write         # güncellenen ilan listesini depoya geri kaydetmek için
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  isle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Kodu indir
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Kütüphaneleri kur
+        run: pip install -r requirements.txt
+
+      - name: En yeni tarama dosyasını işle ve Telegram'a gönder
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          DOSYA=$(ls veri/ham/*.json | sort | tail -1)
+          echo "İşlenen dosya: $DOSYA"
+          python radar.py --isle "$DOSYA"
+
+      - name: Güncellenen ilanları ana dala kaydet
+        if: always()
+        run: |
+          git config user.name "ankara-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add veri/
+          git diff --cached --quiet || git commit -m "İlanlar güncellendi: $(date +%Y-%m-%d)"
+          # Claude başka bir dala gönderdiyse de sonuç ana dala (main) gitsin
+          git push origin HEAD:main || (git pull --rebase origin main && git push origin HEAD:main)
+
+      - name: Hata olursa Telegram'a haber ver
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CALISMA_LINKI: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=⚠️ Ankara Radar bu hafta özet hazırlarken hata verdi. Ayrıntı: ${CALISMA_LINKI}"

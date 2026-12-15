@@ -2,9 +2,12 @@
 ANKARA RADAR — ana program.
 
 Haftalık akış:
+  0. Çarşamba 17:00'de GitHub Actions sabit kaynakların sayfalarını indirip metin olarak
+     veri/sayfalar/ klasörüne kaydeder (python radar.py --sayfalari-indir). Claude'un bulut
+     ortamı çoğu siteye bağlanamadığı için siteleri Claude yerine GitHub okur.
   1. Çarşamba 18:30'da Claude (aboneliğinle çalışan zamanlanmış bulut görevi) GOREV.md'yi
-     uygular: siteleri okur, web'de arar, bulduklarını veri/ham/YYYY-AA-GG.json dosyasına yazar
-     ve GitHub'a gönderir.
+     uygular: veri/sayfalar/ metinlerini okur, web'de arar, bulduklarını
+     veri/ham/YYYY-AA-GG.json dosyasına yazar ve GitHub'a gönderir.
   2. Bu dosya GitHub'a gelince GitHub Actions şunu çalıştırır:
          python radar.py --isle veri/ham/YYYY-AA-GG.json
      → her tarihi ilan sayfasında arar, doğrulanamayanı işaretler,
@@ -17,6 +20,7 @@ Bilgisayarında denemek için:
     .venv/bin/python radar.py --isle veri/ham/DOSYA.json --deneme   # Telegram yerine ekrana
     .venv/bin/python radar.py --kontrol veri/ham/DOSYA.json         # sadece biçim denetimi
     .venv/bin/python radar.py --sadece-kaynaklar                    # siteler okunuyor mu?
+    .venv/bin/python radar.py --sayfalari-indir                     # siteleri veri/sayfalar/'a indir
 """
 import argparse
 import json
@@ -142,6 +146,46 @@ def nobetci() -> int:
     return 0
 
 
+SAYFA_KLASORU = KOK / "veri" / "sayfalar"
+
+
+def _dosya_adi(ad: str) -> str:
+    sade = ad.translate(str.maketrans("çğıöşüÇĞİÖŞÜ", "cgiosuCGIOSU")).lower()
+    return "".join(c if c.isalnum() else "-" for c in sade).strip("-") + ".txt"
+
+
+def sayfalari_indir() -> int:
+    """
+    Sabit kaynakların sayfalarını indirir ve veri/sayfalar/ klasörüne metin olarak yazar.
+    Claude görevi bu dosyaları okur. durum.json hangi sitenin okunup okunamadığını söyler.
+    """
+    SAYFA_KLASORU.mkdir(parents=True, exist_ok=True)
+    for eski in SAYFA_KLASORU.glob("*.txt"):
+        eski.unlink()
+    with ThreadPoolExecutor(max_workers=6) as havuz:
+        sonuclar = list(havuz.map(lambda k: cekici.sayfa_oku(k["url"]), KAYNAKLAR))
+    durum = {"tarih": bugun().isoformat(),
+             "zaman": datetime.now(ISTANBUL).isoformat(timespec="minutes"), "kaynaklar": []}
+    for k, (metin, hata) in zip(KAYNAKLAR, sonuclar):
+        kayit = {"ad": k["ad"], "url": k["url"], "bolum": k["bolum"], "dosya": None, "hata": hata}
+        if metin:
+            metin, kisaldi = cekici.kisalt(metin)
+            dosya = _dosya_adi(k["ad"])
+            (SAYFA_KLASORU / dosya).write_text(f"KAYNAK: {k['ad']}\nADRES: {k['url']}\n\n{metin}\n",
+                                               encoding="utf-8")
+            kayit["dosya"] = dosya
+            kayit["kisaltildi"] = kisaldi
+            log(f"✓ {k['ad']}: {len(metin)} karakter → {dosya}")
+        else:
+            log(f"✗ {k['ad']}: {hata}")
+        durum["kaynaklar"].append(kayit)
+    (SAYFA_KLASORU / "durum.json").write_text(json.dumps(durum, ensure_ascii=False, indent=2) + "\n",
+                                              encoding="utf-8")
+    okunan = sum(1 for d in durum["kaynaklar"] if d["dosya"])
+    print(f"\n{okunan} / {len(KAYNAKLAR)} kaynak okundu.")
+    return 0
+
+
 def sadece_kaynaklar() -> int:
     okunamayan = 0
     for k in KAYNAKLAR:
@@ -162,6 +206,7 @@ def main() -> int:
     grup.add_argument("--kontrol", type=Path, metavar="HAM_DOSYA", help="Ham dosyanın biçimini denetle")
     grup.add_argument("--nobetci", action="store_true", help="Bugünün taraması geldi mi bak")
     grup.add_argument("--sadece-kaynaklar", action="store_true", help="Siteler okunuyor mu dene")
+    grup.add_argument("--sayfalari-indir", action="store_true", help="Sabit kaynakları veri/sayfalar/'a indir")
     ap.add_argument("--deneme", action="store_true", help="Telegram'a gönderme, ekrana yaz")
     args = ap.parse_args()
     env_dosyasini_yukle()
@@ -172,6 +217,8 @@ def main() -> int:
         return kontrol(args.kontrol)
     if args.nobetci:
         return nobetci()
+    if args.sayfalari_indir:
+        return sayfalari_indir()
     return sadece_kaynaklar()
 
 

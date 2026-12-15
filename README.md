@@ -7,8 +7,12 @@ aboneliğinle çalışan zamanlanmış bir görev yapıyor, gerisini ücretsiz G
 ## Nasıl çalışıyor?
 
 ```
+Çarşamba 17:00   GitHub Actions "Sayfaları indir" (ücretsiz)
+                 kaynaklar.py'deki siteleri indirip veri/sayfalar/ klasörüne metin olarak yazar
+                 (Claude'un bulut ortamı bu sitelere doğrudan bağlanamıyor)
+        ↓
 Çarşamba 18:30   Claude bulut görevi (aboneliğinle)
-                 GOREV.md'yi uygular: kaynaklar.py'deki siteleri okur, web'de arar (en fazla 40 arama)
+                 GOREV.md'yi uygular: veri/sayfalar/ metinlerini okur, web'de arar (en fazla 40 arama)
                  → veri/ham/YYYY-AA-GG.json dosyasını GitHub'a gönderir
         ↓
 hemen ardından   GitHub Actions "İşle ve Telegram'a gönder" (ücretsiz)
@@ -31,6 +35,7 @@ Telegram özetinin sırası: 🔥 *Bu hafta kaçırma* (7 gün içindeki son tar
 | `kaynaklar.py` | Her hafta okunan sabit siteler |
 | `GOREV.md` | Claude'un haftalık görev talimatı |
 | `radar.py` | Doğrulama, birleştirme, özet (GitHub Actions çalıştırır) |
+| `veri/sayfalar/` | Sabit kaynakların bu haftaki metinleri (GitHub Actions indirir) |
 | `veri/ham/` | Claude'un her hafta bulduğu ham sonuçlar |
 | `veri/ilanlar.json` | Aktif ilanlar |
 | `veri/arsiv.json` | Tarihi geçmiş ilanlar |

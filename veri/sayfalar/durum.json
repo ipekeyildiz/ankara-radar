@@ -1,0 +1,136 @@
+{
+  "tarih": "2026-12-16",
+  "zaman": "2026-12-16T00:09+03:00",
+  "kaynaklar": [
+    {
+      "ad": "CerModern",
+      "url": "https://www.cermodern.org/",
+      "bolum": "sanat",
+      "dosya": "cermodern.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "CSO Ada Ankara",
+      "url": "https://www.cso.gov.tr/",
+      "bolum": "sanat",
+      "dosya": null,
+      "hata": "sitenin güvenlik sertifikası doğrulanamadı"
+    },
+    {
+      "ad": "Devlet Opera ve Balesi",
+      "url": "https://www.operabale.gov.tr/",
+      "bolum": "sanat",
+      "dosya": "devlet-opera-ve-balesi.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "Devlet Tiyatroları",
+      "url": "https://www.devlettiyatrolari.gov.tr/",
+      "bolum": "sanat",
+      "dosya": null,
+      "hata": "bağlantı kurulamadı (ConnectionError)"
+    },
+    {
+      "ad": "Goethe-Institut Ankara",
+      "url": "https://www.goethe.de/ins/tr/tr/sta/ank/ver.cfm",
+      "bolum": "sanat",
+      "dosya": null,
+      "hata": "site 403 hatası verdi"
+    },
+    {
+      "ad": "Institut français Ankara",
+      "url": "https://www.ifturquie.org/ankara/",
+      "bolum": "sanat",
+      "dosya": "institut-francais-ankara.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "Çankaya Belediyesi",
+      "url": "https://www.cankaya.bel.tr/",
+      "bolum": "sanat",
+      "dosya": "cankaya-belediyesi.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "TÜBİTAK duyuruları",
+      "url": "https://tubitak.gov.tr/tr/duyuru",
+      "bolum": "firsat",
+      "dosya": "tubitak-duyurulari.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "Ulusal Ajans (Erasmus+)",
+      "url": "https://www.ua.gov.tr/",
+      "bolum": "firsat",
+      "dosya": null,
+      "hata": "sitenin güvenlik sertifikası doğrulanamadı"
+    },
+    {
+      "ad": "Hacettepe duyuruları",
+      "url": "https://www.hacettepe.edu.tr/duyurular/",
+      "bolum": "firsat",
+      "dosya": "hacettepe-duyurulari.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "Hacettepe EEM bölümü",
+      "url": "https://www.ee.hacettepe.edu.tr/",
+      "bolum": "firsat",
+      "dosya": "hacettepe-eem-bolumu.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "Ankara Üniversitesi duyuruları",
+      "url": "https://www.ankara.edu.tr/duyurular",
+      "bolum": "firsat",
+      "dosya": null,
+      "hata": "sayfa neredeyse boş geldi (içerik JavaScript ile yükleniyor olabilir)"
+    },
+    {
+      "ad": "Teknofest yarışmaları",
+      "url": "https://www.teknofest.org/tr/competitions/",
+      "bolum": "yarisma",
+      "dosya": "teknofest-yarismalari.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "Hacettepe Teknokent",
+      "url": "https://www.hacettepeteknokent.com.tr/",
+      "bolum": "bulusma",
+      "dosya": "hacettepe-teknokent.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "Ankara Üniversitesi Teknokent",
+      "url": "https://www.ankarateknokent.com/",
+      "bolum": "bulusma",
+      "dosya": "ankara-universitesi-teknokent.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "ODTÜ Teknokent",
+      "url": "https://odtuteknokent.com.tr/",
+      "bolum": "bulusma",
+      "dosya": "odtu-teknokent.txt",
+      "hata": null,
+      "kisaltildi": false
+    },
+    {
+      "ad": "Gazi Teknopark",
+      "url": "https://www.gaziteknopark.com.tr/",
+      "bolum": "bulusma",
+      "dosya": null,
+      "hata": "sayfa neredeyse boş geldi (içerik JavaScript ile yükleniyor olabilir)"
+    }
+  ]
+}

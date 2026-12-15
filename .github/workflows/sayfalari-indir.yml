@@ -1,0 +1,39 @@
+# Çarşamba 17:00'de (İstanbul) sabit kaynakların sayfalarını indirip veri/sayfalar/ klasörüne yazar.
+# Claude'un bulut ortamı çoğu siteye bağlanamıyor; bu yüzden siteleri GitHub okur,
+# 18:30'da çalışan Claude görevi de bu metinleri depodan okur.
+# GitHub saatleri UTC kullanır: İstanbul 17:00 = UTC 14:00.
+
+name: Sayfaları indir
+
+on:
+  schedule:
+    - cron: "0 14 * * 3"   # 3 = çarşamba
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  indir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Sabit kaynakları indir
+        run: python radar.py --sayfalari-indir
+      - name: Depoya kaydet
+        run: |
+          git config user.name "ankara-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A veri/sayfalar/
+          git diff --cached --quiet || git commit -m "Kaynak sayfaları indirildi: $(date +%Y-%m-%d)"
+          git push origin HEAD:main || (git pull --rebase origin main && git push origin HEAD:main)

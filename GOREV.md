@@ -10,29 +10,45 @@ ve Telegram'a gönderme işini GitHub Actions yapar; sen bunlara dokunma.
 1. Bugünün İstanbul tarihini al: `TZ=Europe/Istanbul date +%F` (aşağıda BUGUN).
 2. `ayarlar.py` dosyasını oku: `PROFIL` (kişi ve kurallar), `BOLUMLER` (5 bölüm ve kapsamları),
    `ARAMA_PAYI` ve `TOPLAM_ARAMA_BUTCESI`.
-3. `kaynaklar.py` dosyasını oku: her hafta okunacak sabit siteler.
-4. `veri/ilanlar.json` dosyasına göz at: zaten bilinen ilanlar. Bunları yeniden bulmak için
+3. `veri/ilanlar.json` dosyasına göz at: zaten bilinen ilanlar. Bunları yeniden bulmak için
    arama harcama; ama karşına çıkarlarsa yeni bilgiyle (ör. tarih) yine listeye ekle.
 
-## 1. Sabit kaynaklar
+**Ağ hakkında önemli not:** Bu bulut ortamı çoğu siteye doğrudan bağlanamaz; WebFetch büyük
+ihtimalle `ENOTFOUND` hatası verir. Bu bir sorun değil, sistem buna göre kuruldu:
+- Sabit kaynakların sayfalarını GitHub Actions saat 17:00'de indirip `veri/sayfalar/` klasörüne yazar.
+- WebSearch çalışır; ilanları arama sonuçlarından bulursun.
+- **Tarih doğrulamasını sen değil, GitHub Actions yapar:** Dosyanı gönderdikten sonra her ilanın
+  linkini açıp tarihin sayfada gerçekten yazıp yazmadığına bakar, yazmıyorsa "(doğrulanamadı)" diye işaretler.
+  Bu yüzden **bir sayfayı açamadın diye ilanı atlama**. Yalnızca gördüğün metinde açıkça yazan tarihi yaz.
+- WebFetch'i en fazla bir kez dene; `ENOTFOUND` verirse bir daha deneme.
 
-`kaynaklar.py` içindeki her siteyi WebFetch ile aç. Profile uyan, hâlâ geçerli ilanları çıkar.
-- İlanın kendi sayfası varsa ve tarihler ana sayfada yazmıyorsa, o sayfayı da WebFetch ile aç.
-- Site açılmazsa ya da boş gelirse, nedenini kısa yazarak `okunamayanlar` listesine ekle.
-  Sessizce atlama.
+## 1. Sabit kaynaklar (`veri/sayfalar/`)
+
+1. `veri/sayfalar/durum.json` dosyasını oku. `tarih` alanı BUGUN değilse (sayfalar bu hafta
+   indirilmemişse) `okunamayanlar` listesine `{"kaynak": "Sabit kaynaklar", "neden": "sayfalar bu hafta indirilmemiş (durum.json tarihi: ...)"}`
+   ekle, ama eldeki metinleri yine kullan.
+2. `kaynaklar` listesindeki her kayıt için:
+   - `dosya` doluysa o `.txt` dosyasını oku. Profile uyan, hâlâ geçerli ilanları çıkar.
+     Metindeki linkler "yazı (adres)" biçimindedir; ilanın kendi adresini `link` alanına yaz.
+     Kaynağın adını `kaynak`, sayfanın adresini `kaynak_url` alanına yaz.
+   - `dosya` boşsa (`hata` doluysa) kaynağı `okunamayanlar` listesine `hata` metniyle ekle.
+     Sessizce atlama. Bu kaynak için uygunsa tek bir WebSearch ile güncel duyurularını arayabilirsin.
 
 ## 2. Web araması
 
 Her bölüm için WebSearch ile ara (Türkçe ve İngilizce sorguları karıştır).
 - Bölüm başına en fazla `ARAMA_PAYI` kadar, toplamda en fazla `TOPLAM_ARAMA_BUTCESI` (40) arama.
   **Yaptığın aramaları say.**
-- Umut verici sonuçların ilan sayfasını WebFetch ile aç ve tarihleri oradan oku.
+- Tarihleri arama sonuçlarının metninden oku. Sonuçlarda tarih görünmüyorsa ilanın adıyla
+  ("... son başvuru tarihi" gibi) bir arama daha yapabilirsin; yine göremezsen tarihi `null` bırak.
 - Resmi kaynakları (kurumun kendi sitesi, üniversite, ajans) haber ya da derleme sitelerine tercih et.
+  `link` olarak mümkünse kurumun kendi ilan sayfasını ver; doğrulama o sayfadan yapılır.
 - Bir bölüm için 6-15 gerçekten uygun ilan hedefle. Az ama doğru, çok ama şüpheliden iyidir.
 
 ## 3. Kurallar (çok önemli)
 
-- **Hiçbir tarihi uydurma.** Bir tarih açtığın sayfada açıkça yazmıyorsa `null` yaz.
+- **Hiçbir tarihi uydurma.** Bir tarih okuduğun metinde (sayfa metni ya da arama sonucu)
+  açıkça yazmıyorsa `null` yaz.
   Gün ve ay yazıp yıl yazmıyorsa, BUGUN'den sonraki ilk uygun yılı kullan.
 - Tarihleri `YYYY-AA-GG` biçiminde yaz.
 - Son başvurusu ve etkinliği geçmiş olanları alma.
@@ -67,7 +83,7 @@ Her bölüm için WebSearch ile ara (Türkçe ve İngilizce sorguları karışt�
       "kimler": "Lisans öğrencileri",
       "link": "https://ilanin-kendi-sayfasi",
       "kaynak": "Web araması",
-      "kaynak_url": "https://tarihi-okudugun-sayfa"
+      "kaynak_url": "https://ilani-buldugun-sayfa"
     }
   ]
 }
@@ -78,8 +94,9 @@ Alanlar:
 - `son_basvuru`: başvuru/kayıt için son gün. `etkinlik_tarihi`: etkinliğin (başlangıç) günü.
   `sergi_bitis`: serginin son açık günü. `bilet_satis`: biletlerin satışa çıkacağı gün
   (zaten satıştaysa `null`).
-- `kaynak`: sabit kaynaktan geldiyse `kaynaklar.py`'deki adı, aramadan geldiyse `"Web araması"`.
-- `kaynak_url`: tarihleri okuduğun sayfa (`link` ile aynıysa yine yaz).
+- `kaynak`: sabit kaynaktan geldiyse `durum.json`'daki `ad`, aramadan geldiyse `"Web araması"`.
+- `kaynak_url`: sabit kaynakta sayfanın adresi (`durum.json`'daki `url`); aramada ilanı bulduğun
+  sonucun adresi (`link` ile aynıysa yine yaz).
 - Bilinmeyen metin alanları için `null` yaz.
 
 Yazdıktan sonra denetle ve sorun kalmayana kadar düzelt:

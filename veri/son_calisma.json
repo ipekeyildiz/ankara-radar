@@ -1,43 +1,10 @@
 {
-  "tarih": "2026-12-16T00:28+03:00",
+  "tarih": "2026-12-16T18:40+03:00",
   "ham_dosya": "2026-12-16.json",
-  "yeni": 33,
-  "toplam": 33,
+  "yeni": 29,
+  "toplam": 62,
   "arsiv": 0,
-  "arama": 39,
-  "okunamayanlar": [
-    {
-      "kaynak": "CSO Ada Ankara",
-      "neden": "sitenin güvenlik sertifikası doğrulanamadı (GitHub Actions indirmesi)"
-    },
-    {
-      "kaynak": "Devlet Tiyatroları",
-      "neden": "bağlantı kurulamadı (ConnectionError)"
-    },
-    {
-      "kaynak": "Goethe-Institut Ankara",
-      "neden": "site 403 hatası verdi"
-    },
-    {
-      "kaynak": "Ulusal Ajans (Erasmus+)",
-      "neden": "sitenin güvenlik sertifikası doğrulanamadı; WebFetch denemesi de ENOTFOUND verdi"
-    },
-    {
-      "kaynak": "Ankara Üniversitesi duyuruları",
-      "neden": "sayfa neredeyse boş geldi (içerik JavaScript ile yükleniyor olabilir)"
-    },
-    {
-      "kaynak": "Gazi Teknopark",
-      "neden": "sayfa neredeyse boş geldi (içerik JavaScript ile yükleniyor olabilir)"
-    },
-    {
-      "kaynak": "Hacettepe duyuruları",
-      "neden": "sayfa indirildi ama yalnızca menü/kategori bağlantıları vardı, duyuru listesi yoktu"
-    },
-    {
-      "kaynak": "Devlet Opera ve Balesi",
-      "neden": "sayfa indirildi ama etkinlik listesi boştu (içerik JavaScript ile yükleniyor olabilir)"
-    }
-  ],
+  "arama": 36,
+  "okunamayanlar": [],
   "bicim_sorunlari": []
 }

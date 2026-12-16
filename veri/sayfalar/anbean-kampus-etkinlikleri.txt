@@ -84,26 +84,26 @@ Son Başvuru
 17 Ocak
 Detaylı Bilgi
 ⏳ Son Gün!
-Garanti BBVA Genç Yeni Nesil Kariyer Okulu - Yapay Zeka Serisi
-Hemen Kaydol!
-Eğitim
+Stajyer&MT Hikayeleri
+Hayalindeki Şirketi Genç Yeteneklerden Dinle!
+Meet-up
 Başlangıç Tarihi
-16 Aralık
+17 Aralık
 Bitiş Tarihi
 17 Aralık
 Son Kayıt
-16 Aralık
+17 Aralık
 Detaylı Bilgi
-⏳ Son Gün!
-Akbank ile Gençliğin Yeni Yıl Rotası 2026
-Yeni yıla ilham dolu bir başlangıç yap!
+⏳ 4 gün kaldı!
+Tech&Dev Talks Ankara - 2026
+Teknolojinin kalbi Ankara'da atıyor!
 Meet-up
 Başlangıç Tarihi
 25 Aralık
 Bitiş Tarihi
 25 Aralık
 Son Başvuru
-16 Aralık
+21 Aralık
 Detaylı Bilgi
 Veri Bilimi ve Yapay Zeka Eğitimi
 Veriden öğrenen modeller kur, tahminler üret ve yapay zeka çözümlerini canlıya al.
@@ -115,27 +115,6 @@ Pratik
 Sertifika
 18 Adet
 Detaylı Bilgi (https://coderspace.io/pro/veri-bilimi-ve-yapay-zeka/?utm_source=anbeankampus&utm_medium=partnership&utm_campaign=pro-vb-anbean)
-⏳ 1 gün kaldı!
-Stajyer&MT Hikayeleri
-Hayalindeki Şirketi Genç Yeteneklerden Dinle!
-Meet-up
-Başlangıç Tarihi
-17 Aralık
-Bitiş Tarihi
-17 Aralık
-Son Kayıt
-17 Aralık
-Detaylı Bilgi
-Tech&Dev Talks Ankara - 2026
-Teknolojinin kalbi Ankara'da atıyor!
-Meet-up
-Başlangıç Tarihi
-25 Aralık
-Bitiş Tarihi
-25 Aralık
-Son Başvuru
-21 Aralık
-Detaylı Bilgi
 Garanti BBVA Genç Winter Camp
 Hemen Başvur!
 Eğitim
@@ -256,6 +235,16 @@ Bitiş Tarihi
 Son Kayıt
 13 Mayıs
 Detaylı Bilgi
+Akbank ile Gençliğin Yeni Yıl Rotası 2026
+Yeni yıla ilham dolu bir başlangıç yap!
+Meet-up
+Başlangıç Tarihi
+25 Aralık
+Bitiş Tarihi
+25 Aralık
+Son Başvuru
+16 Aralık
+Başvurular Tamamlandı
 Akbank Fellowship 2026
 Geleceğini Akbank İle Tasarlamaya Hazır Mısın?
 Fellowship
@@ -272,6 +261,16 @@ Bitiş Tarihi
 Son Başvuru
 03 Aralık
 Başvurular Tamamlandı
+Garanti BBVA Genç Yeni Nesil Kariyer Okulu - Yapay Zeka Serisi
+Hemen Kaydol!
+Eğitim
+Başlangıç Tarihi
+16 Aralık
+Bitiş Tarihi
+17 Aralık
+Son Kayıt
+16 Aralık
+Kayıtlar Tamamlandı
 Garanti BBVA Kampüs Roadshow - Trakya Üniversitesi
 Bu Etkinliği ve Sertifikayı Kaçırmamak İçin Hemen Kaydol! 🚀
 Meet-up

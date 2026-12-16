@@ -76,30 +76,6 @@ Tür Seçin
 Konser
 Büyüklere
 Çocuklara
-OKULUMUZ ORMAN
-16.12.2026
-•
-11:00
-ANTALYA
-ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ
-Bilet Al (https://biletinial.com/opera-bale/okulumuz-orman-antalya-dob)
-Detay (https://www.operabale.gov.tr/eser/okulumuz-orman-3425)
-TOSCA
-16.12.2026
-•
-20:00
-İZMİR
-BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU
-Bilet Al (https://biletinial.com/opera-bale/tosca-izmir-dob)
-Detay (https://www.operabale.gov.tr/eser/tosca-88)
-FREKANS
-16.12.2026
-•
-20:00
-ANKARA
-OPERA SAHNESİ
-Bilet Al (https://biletinial.com/opera-bale/frekans-ankara-dob)
-Detay (https://www.operabale.gov.tr/eser/frekans-3288)
 ÇÖPLÜK KRALI VE İCATÇI
 17.12.2026
 •
@@ -236,6 +212,30 @@ ANKARA
 ATATÜRK SANAT MERKEZİ ÇANKAYA KIRMIZI SALON
 Bilet Al (https://biletinial.com/opera-bale/findikkiran-adob)
 Detay (https://www.operabale.gov.tr/eser/findikkiran-114)
+KONSER
+22.12.2026
+•
+14:00
+MERSİN
+TARSUS MÜZESİ
+Bilet Al (https://biletinial.com/tr-tr/etkinlik-takvimi/713)
+Detay (https://www.operabale.gov.tr/eser/konser-2270)
+MÜZE KONSERİ
+22.12.2026
+•
+14:00
+ANKARA
+CUMHURİYET MÜZESİ
+Bilet Al (https://biletinial.com/opera-bale/9-ekim-konseri-ankara-dob)
+Detay (https://www.operabale.gov.tr/eser/muze-konseri-2245)
+ATTİLA
+22.12.2026
+•
+20:00
+ANTALYA
+ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ
+Bilet Al (https://biletinial.com/opera-bale/attila-antalya-dob)
+Detay (https://www.operabale.gov.tr/eser/attila-3298)
 Program
 Program (https://www.operabale.gov.tr/program)
 Festivaller & Yarışmalar

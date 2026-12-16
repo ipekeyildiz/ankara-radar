@@ -12,22 +12,21 @@ Menü
 EN
 GENEL PROGRAM
 Ankara
-BÜYÜK TİYATRO
+CSO ADA ANKARA ZİRAAT BANKASI ANA SALON
 CÜNEYT GÖKÇER SAHNESİ
 ŞİNASİ SAHNESİ
 KÜÇÜK TİYATRO
-15 Aralık 2026 Salı 20:00 SEFİLLER (https://www.devtiyatro.gov.tr/oyunlar/sefiller)
-18 Aralık 2026 Cuma 20:00 SEFİLLER (https://www.devtiyatro.gov.tr/oyunlar/sefiller)
-20 Aralık 2026 Pazar 20:00 SEFİLLER (https://www.devtiyatro.gov.tr/oyunlar/sefiller)
-22 Aralık 2026 Salı 20:00 SİYAHLI KADIN (BİR HAYALET OYUNU) (https://www.devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu)
-25 Aralık 2026 Cuma 20:00 SİYAHLI KADIN (BİR HAYALET OYUNU) (https://www.devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu)
-27 Aralık 2026 Pazar 20:00 SİYAHLI KADIN (BİR HAYALET OYUNU) (https://www.devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu)
-29 Aralık 2026 Salı 20:00 AŞIK VEYSEL (https://www.devtiyatro.gov.tr/oyunlar/asik-veysel)
-03 Ocak 2027 Pazar 20:00 ANNE BOLEYN (https://www.devtiyatro.gov.tr/oyunlar/anne-boleyn)
-05 Ocak 2027 Salı 20:00 SEFİLLER (https://www.devtiyatro.gov.tr/oyunlar/sefiller)
-08 Ocak 2027 Cuma 20:00 SEFİLLER (https://www.devtiyatro.gov.tr/oyunlar/sefiller)
-10 Ocak 2027 Pazar 20:00 SEFİLLER (https://www.devtiyatro.gov.tr/oyunlar/sefiller)
-15 Aralık 2026 Salı 20:00 SEN DE GİTME TRİYANDAFİLİS (https://www.devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis)
+16 Aralık 2026 Çarşamba 20:00 ÖLÜME MAHKÛM SEYİRCİ (https://www.devtiyatro.gov.tr/oyunlar/olume-mahkum-seyirci)
+16 Aralık 2026 Çarşamba 20:00 ÖLÜME MAHKÛM SEYİRCİ (https://www.devtiyatro.gov.tr/oyunlar/olume-mahkum-seyirci)
+23 Aralık 2026 Çarşamba 20:00 HEPYEK (https://www.devtiyatro.gov.tr/oyunlar/hepyek)
+23 Aralık 2026 Çarşamba 20:00 HEPYEK (https://www.devtiyatro.gov.tr/oyunlar/hepyek)
+30 Aralık 2026 Çarşamba 20:00 SEN DE GİTME TRİYANDAFİLİS (https://www.devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis)
+30 Aralık 2026 Çarşamba 20:00 SEN DE GİTME TRİYANDAFİLİS (https://www.devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis)
+06 Ocak 2027 Çarşamba 20:00 12 ÖFKELİ. (https://www.devtiyatro.gov.tr/oyunlar/12-ofkeli)
+06 Ocak 2027 Çarşamba 20:00 12 ÖFKELİ. (https://www.devtiyatro.gov.tr/oyunlar/12-ofkeli)
+13 Ocak 2027 Çarşamba 20:00 ÖTEKİ ANKARA MÜZİKALİ (https://www.devtiyatro.gov.tr/oyunlar/oteki-ankara-muzikali)
+20 Ocak 2027 Çarşamba 20:00 ANNE BOLEYN (https://www.devtiyatro.gov.tr/oyunlar/anne-boleyn)
+27 Ocak 2027 Çarşamba 20:00 KUŞLAR (https://www.devtiyatro.gov.tr/oyunlar/kuslar)
 16 Aralık 2026 Çarşamba 20:00 SEN DE GİTME TRİYANDAFİLİS (https://www.devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis)
 17 Aralık 2026 Perşembe 20:00 SEN DE GİTME TRİYANDAFİLİS (https://www.devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis)
 18 Aralık 2026 Cuma 20:00 SEN DE GİTME TRİYANDAFİLİS (https://www.devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis)
@@ -49,7 +48,6 @@ KÜÇÜK TİYATRO
 08 Ocak 2027 Cuma 20:00 EDMOND (https://www.devtiyatro.gov.tr/oyunlar/edmond)
 09 Ocak 2027 Cumartesi 15:00 EDMOND (https://www.devtiyatro.gov.tr/oyunlar/edmond)
 09 Ocak 2027 Cumartesi 20:00 EDMOND (https://www.devtiyatro.gov.tr/oyunlar/edmond)
-15 Aralık 2026 Salı 20:00 GÖKYÜZÜ (https://www.devtiyatro.gov.tr/oyunlar/gokyuzu)
 16 Aralık 2026 Çarşamba 20:00 GÖKYÜZÜ (https://www.devtiyatro.gov.tr/oyunlar/gokyuzu)
 17 Aralık 2026 Perşembe 20:00 GÖKYÜZÜ (https://www.devtiyatro.gov.tr/oyunlar/gokyuzu)
 18 Aralık 2026 Cuma 20:00 GÖKYÜZÜ (https://www.devtiyatro.gov.tr/oyunlar/gokyuzu)
@@ -72,7 +70,6 @@ KÜÇÜK TİYATRO
 09 Ocak 2027 Cumartesi 20:00 ADEL SENİ SEÇTİ (https://www.devtiyatro.gov.tr/oyunlar/adel-seni-secti)
 09 Ocak 2027 Cumartesi 15:00 ADEL SENİ SEÇTİ (https://www.devtiyatro.gov.tr/oyunlar/adel-seni-secti)
 10 Ocak 2027 Pazar 13:00 KARGA İLE AYI YA DA GÜNEŞ HERKES İÇİN PARLAR (https://www.devtiyatro.gov.tr/oyunlar/karga-ile-ayi-ya-da-gunes-herkes-icin-parlar)
-15 Aralık 2026 Salı 20:00 DOSYA: KELEBEK (https://www.devtiyatro.gov.tr/oyunlar/dosya-kelebek-2)
 16 Aralık 2026 Çarşamba 20:00 DOSYA: KELEBEK (https://www.devtiyatro.gov.tr/oyunlar/dosya-kelebek-2)
 17 Aralık 2026 Perşembe 20:00 DOSYA: KELEBEK (https://www.devtiyatro.gov.tr/oyunlar/dosya-kelebek-2)
 18 Aralık 2026 Cuma 20:00 DOSYA: KELEBEK (https://www.devtiyatro.gov.tr/oyunlar/dosya-kelebek-2)
@@ -98,7 +95,6 @@ MECİDİYEKÖY STÜDYO SAHNE
 AKM TİYATRO SALONU
 MECİDİYEKÖY BÜYÜK SAHNE
 KÜÇÜKÇEKMECE CKSM
-15 Aralık 2026 Salı 18:00 TEHLİKELİ SAPLANTI (https://www.devtiyatro.gov.tr/oyunlar/tehlikeli-saplanti)
 16 Aralık 2026 Çarşamba 18:00 TEHLİKELİ SAPLANTI (https://www.devtiyatro.gov.tr/oyunlar/tehlikeli-saplanti)
 17 Aralık 2026 Perşembe 18:00 TEHLİKELİ SAPLANTI (https://www.devtiyatro.gov.tr/oyunlar/tehlikeli-saplanti)
 18 Aralık 2026 Cuma 18:00 TEHLİKELİ SAPLANTI (https://www.devtiyatro.gov.tr/oyunlar/tehlikeli-saplanti)
@@ -158,7 +154,6 @@ KARŞIYAKA RAGIP HAYKIR SAHNESİ
 BORNOVA KÜLTÜR VE SANAT MERKEZİ BOZKURT KURUÇ SAHNESİ
 DEVLET TİYATROLARI URLA AKM SAHNESİ
 BKSM BOZKURT KURUÇ FUAYE
-15 Aralık 2026 Salı 20:00 NİZAMÜLMÜLK (https://www.devtiyatro.gov.tr/oyunlar/nizamulmulk)
 16 Aralık 2026 Çarşamba 20:00 NİZAMÜLMÜLK (https://www.devtiyatro.gov.tr/oyunlar/nizamulmulk)
 17 Aralık 2026 Perşembe 20:00 NİZAMÜLMÜLK (https://www.devtiyatro.gov.tr/oyunlar/nizamulmulk)
 18 Aralık 2026 Cuma 20:00 NİZAMÜLMÜLK (https://www.devtiyatro.gov.tr/oyunlar/nizamulmulk)
@@ -180,7 +175,6 @@ BKSM BOZKURT KURUÇ FUAYE
 08 Ocak 2027 Cuma 20:00 KAFKAS TEBEŞİR DAİRESİ (https://www.devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi)
 09 Ocak 2027 Cumartesi 20:00 KAFKAS TEBEŞİR DAİRESİ (https://www.devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi)
 09 Ocak 2027 Cumartesi 15:00 KAFKAS TEBEŞİR DAİRESİ (https://www.devtiyatro.gov.tr/oyunlar/kafkas-tebesir-dairesi)
-15 Aralık 2026 Salı 20:00 HAYÂL-İ TEMSİL (https://www.devtiyatro.gov.tr/oyunlar/hayal-i-temsil)
 16 Aralık 2026 Çarşamba 20:00 HAYÂL-İ TEMSİL (https://www.devtiyatro.gov.tr/oyunlar/hayal-i-temsil)
 17 Aralık 2026 Perşembe 20:00 HAYÂL-İ TEMSİL (https://www.devtiyatro.gov.tr/oyunlar/hayal-i-temsil)
 18 Aralık 2026 Cuma 20:00 HAYÂL-İ TEMSİL (https://www.devtiyatro.gov.tr/oyunlar/hayal-i-temsil)
@@ -210,7 +204,6 @@ BKSM BOZKURT KURUÇ FUAYE
 03 Ocak 2027 Pazar 14:00 BÖCEK OTELİ (https://www.devtiyatro.gov.tr/oyunlar/bocek-oteli)
 Bursa
 AHMET VEFİK PAŞA SAHNESİ
-15 Aralık 2026 Salı 20:00 SCAPİN VE YENİ DOLAPLARI (https://www.devtiyatro.gov.tr/oyunlar/scapin-ve-yeni-dolaplari)
 16 Aralık 2026 Çarşamba 20:00 SCAPİN VE YENİ DOLAPLARI (https://www.devtiyatro.gov.tr/oyunlar/scapin-ve-yeni-dolaplari)
 17 Aralık 2026 Perşembe 20:00 SCAPİN VE YENİ DOLAPLARI (https://www.devtiyatro.gov.tr/oyunlar/scapin-ve-yeni-dolaplari)
 18 Aralık 2026 Cuma 20:00 SCAPİN VE YENİ DOLAPLARI (https://www.devtiyatro.gov.tr/oyunlar/scapin-ve-yeni-dolaplari)
@@ -250,7 +243,6 @@ FERAİZCİZADE ODA TİYATROSU
 09 Ocak 2027 Cumartesi 18:00 BİR YAŞDÖNÜMÜ RÜYASI (https://www.devtiyatro.gov.tr/oyunlar/bir-yasdonumu-ruyasi)
 Adana
 RAMAZANOĞLU KÜLTÜR MERKEZİ
-15 Aralık 2026 Salı 20:00 ŞEKERPARE (https://www.devtiyatro.gov.tr/oyunlar/sekerpare)
 16 Aralık 2026 Çarşamba 20:00 ŞEKERPARE (https://www.devtiyatro.gov.tr/oyunlar/sekerpare)
 17 Aralık 2026 Perşembe 20:00 ŞEKERPARE (https://www.devtiyatro.gov.tr/oyunlar/sekerpare)
 22 Aralık 2026 Salı 20:00 MÜFETTİŞ (Prömiyer) (https://www.devtiyatro.gov.tr/oyunlar/mufettis)
@@ -277,8 +269,6 @@ RAMAZANOĞLU FUAYE SAHNESİ
 06 Ocak 2027 Çarşamba 14:00 UMUDUNU YİTİRMEYEN SIĞIRCIK (https://www.devtiyatro.gov.tr/oyunlar/umudunu-yitirmeyen-sigircik)
 Trabzon
 HALUK ONGAN SAHNESİ
-15 Aralık 2026 Salı 10:00 ELDİVENLERİMİ KİM ALDI? (https://www.devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi)
-15 Aralık 2026 Salı 11:00 ELDİVENLERİMİ KİM ALDI? (https://www.devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi)
 16 Aralık 2026 Çarşamba 10:00 ELDİVENLERİMİ KİM ALDI? (https://www.devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi)
 16 Aralık 2026 Çarşamba 11:00 ELDİVENLERİMİ KİM ALDI? (https://www.devtiyatro.gov.tr/oyunlar/eldivenlerimi-kim-aldi)
 17 Aralık 2026 Perşembe 20:00 SESSİZLİK! KAYITTAYIZ! (https://www.devtiyatro.gov.tr/oyunlar/sessizlik-kayittayiz)
@@ -310,7 +300,6 @@ ODA TİYATROSU SAHNESİ
 CAHİT SITKI TARANCI KÜLTÜR MERKEZİ ORHAN ASENA SAHNESİ
 KAYAPINAR KÜLTÜR MERKEZİ SAHNESİ
 KAYAPINAR KÜLTÜR MERKEZİ FUAYE
-15 Aralık 2026 Salı 20:00 BORDERLİNE (https://www.devtiyatro.gov.tr/oyunlar/borderline)
 16 Aralık 2026 Çarşamba 20:00 BORDERLİNE (https://www.devtiyatro.gov.tr/oyunlar/borderline)
 22 Aralık 2026 Salı 20:00 GÜN EKSİLMESİN PENCEREMDEN (https://www.devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden)
 23 Aralık 2026 Çarşamba 20:00 GÜN EKSİLMESİN PENCEREMDEN (https://www.devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden)
@@ -338,19 +327,6 @@ KAYAPINAR KÜLTÜR MERKEZİ FUAYE
 30 Aralık 2026 Çarşamba 13:00 GİZLİ BAHÇE'NİN BEZELYESİ (https://www.devtiyatro.gov.tr/oyunlar/gizli-bahcenin-bezelyesi)
 06 Ocak 2027 Çarşamba 13:00 GİZLİ BAHÇE'NİN BEZELYESİ (https://www.devtiyatro.gov.tr/oyunlar/gizli-bahcenin-bezelyesi)
 Antalya
-H.İ.K.M. SANAT GALERİSİ
-15 Aralık 2026 Salı 11:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
-15 Aralık 2026 Salı 14:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
-20 Aralık 2026 Pazar 14:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
-20 Aralık 2026 Pazar 16:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
-22 Aralık 2026 Salı 11:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
-22 Aralık 2026 Salı 14:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
-27 Aralık 2026 Pazar 16:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
-29 Aralık 2026 Salı 11:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
-29 Aralık 2026 Salı 14:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
-05 Ocak 2027 Salı 11:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
-05 Ocak 2027 Salı 14:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
-10 Ocak 2027 Pazar 16:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
 HAŞİM İŞCAN KÜLTÜR MERKEZİ DT SAHNESİ
 16 Aralık 2026 Çarşamba 20:00 KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı) (Prömiyer) (https://www.devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi)
 17 Aralık 2026 Perşembe 20:00 KARISINA GÖRE BİR HALK DÜŞMANI (Türkiye - Norveç Ortak Yapımı) (https://www.devtiyatro.gov.tr/oyunlar/karisina-gore-bir-halk-dusmani-turkiye-norvec-ortak-yapimi)
@@ -373,9 +349,19 @@ HAŞİM İŞCAN KÜLTÜR MERKEZİ DT SAHNESİ
 09 Ocak 2027 Cumartesi 20:00 YOLDAN ÇIKAN OYUN (https://www.devtiyatro.gov.tr/oyunlar/yoldan-cikan-oyun)
 09 Ocak 2027 Cumartesi 15:00 YOLDAN ÇIKAN OYUN (https://www.devtiyatro.gov.tr/oyunlar/yoldan-cikan-oyun)
 10 Ocak 2027 Pazar 14:00 KIRMIZI CÜCE (https://www.devtiyatro.gov.tr/oyunlar/kirmizi-cuce)
+H.İ.K.M. SANAT GALERİSİ
+20 Aralık 2026 Pazar 14:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
+20 Aralık 2026 Pazar 16:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
+22 Aralık 2026 Salı 11:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
+22 Aralık 2026 Salı 14:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
+27 Aralık 2026 Pazar 16:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
+29 Aralık 2026 Salı 11:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
+29 Aralık 2026 Salı 14:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
+05 Ocak 2027 Salı 11:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
+05 Ocak 2027 Salı 14:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
+10 Ocak 2027 Pazar 16:00 ÜÇ KEDİ BİR DİLEK (https://www.devtiyatro.gov.tr/oyunlar/uc-kedi-bir-dilek)
 Erzurum
 ERZURUM DT SAHNESİ
-15 Aralık 2026 Salı 11:00 İBİŞ'İN UZAY MACERASI (https://www.devtiyatro.gov.tr/oyunlar/ibisin-uzay-macerasi)
 16 Aralık 2026 Çarşamba 11:00 İBİŞ'İN UZAY MACERASI (https://www.devtiyatro.gov.tr/oyunlar/ibisin-uzay-macerasi)
 17 Aralık 2026 Perşembe 19:30 SAVAŞ VE BARIŞ (https://www.devtiyatro.gov.tr/oyunlar/savas-ve-baris)
 18 Aralık 2026 Cuma 19:30 SAVAŞ VE BARIŞ (https://www.devtiyatro.gov.tr/oyunlar/savas-ve-baris)
@@ -402,8 +388,6 @@ ERZURUM DT FUAYE
 20 Aralık 2026 Pazar 14:00 ORMANDAKİ DEV (https://www.devtiyatro.gov.tr/oyunlar/ormandaki-dev)
 Konya
 KONYA DT SAHNESİ
-15 Aralık 2026 Salı 11:00 BOĞAÇ HAN (https://www.devtiyatro.gov.tr/oyunlar/bogac-han)
-15 Aralık 2026 Salı 14:00 BOĞAÇ HAN (https://www.devtiyatro.gov.tr/oyunlar/bogac-han)
 16 Aralık 2026 Çarşamba 11:00 BOĞAÇ HAN (https://www.devtiyatro.gov.tr/oyunlar/bogac-han)
 17 Aralık 2026 Perşembe 20:00 YUNUS BENEM (KUMDAN ŞEHİR) (https://www.devtiyatro.gov.tr/oyunlar/yunus-benem-kumdan-sehir)
 18 Aralık 2026 Cuma 20:00 YUNUS BENEM (KUMDAN ŞEHİR) (https://www.devtiyatro.gov.tr/oyunlar/yunus-benem-kumdan-sehir)
@@ -421,20 +405,18 @@ KONYA DT SAHNESİ
 30 Aralık 2026 Çarşamba 11:00 BOĞAÇ HAN (https://www.devtiyatro.gov.tr/oyunlar/bogac-han)
 02 Ocak 2027 Cumartesi 20:00 WOYZECK (https://www.devtiyatro.gov.tr/oyunlar/woyzeck)
 02 Ocak 2027 Cumartesi 15:00 WOYZECK (https://www.devtiyatro.gov.tr/oyunlar/woyzeck)
-05 Ocak 2027 Salı 11:00 YUAN HUAN'IN KULÜBESİ (https://www.devtiyatro.gov.tr/oyunlar/yuan-huanin-kulubesi)
-05 Ocak 2027 Salı 14:00 YUAN HUAN'IN KULÜBESİ (https://www.devtiyatro.gov.tr/oyunlar/yuan-huanin-kulubesi)
-06 Ocak 2027 Çarşamba 11:00 YUAN HUAN'IN KULÜBESİ (https://www.devtiyatro.gov.tr/oyunlar/yuan-huanin-kulubesi)
+05 Ocak 2027 Salı 11:00 EĞLENCE DÜNYASI (https://www.devtiyatro.gov.tr/oyunlar/eglence-dunyasi)
+05 Ocak 2027 Salı 14:00 EĞLENCE DÜNYASI (https://www.devtiyatro.gov.tr/oyunlar/eglence-dunyasi)
+06 Ocak 2027 Çarşamba 11:00 EĞLENCE DÜNYASI (https://www.devtiyatro.gov.tr/oyunlar/eglence-dunyasi)
 07 Ocak 2027 Perşembe 20:00 YASTIK ADAM (https://www.devtiyatro.gov.tr/oyunlar/yastik-adam)
 08 Ocak 2027 Cuma 20:00 YASTIK ADAM (https://www.devtiyatro.gov.tr/oyunlar/yastik-adam)
 09 Ocak 2027 Cumartesi 20:00 YASTIK ADAM (https://www.devtiyatro.gov.tr/oyunlar/yastik-adam)
 09 Ocak 2027 Cumartesi 15:00 YASTIK ADAM (https://www.devtiyatro.gov.tr/oyunlar/yastik-adam)
 Sivas
 SİVAS DT FUAYE
-15 Aralık 2026 Salı 10:30 ÇAYIRIN EN TUHAF YUVASI (https://www.devtiyatro.gov.tr/oyunlar/cayirin-en-tuhaf-yuvasi)
 16 Aralık 2026 Çarşamba 10:30 ÇAYIRIN EN TUHAF YUVASI (https://www.devtiyatro.gov.tr/oyunlar/cayirin-en-tuhaf-yuvasi)
 27 Aralık 2026 Pazar 14:00 ÇAYIRIN EN TUHAF YUVASI (https://www.devtiyatro.gov.tr/oyunlar/cayirin-en-tuhaf-yuvasi)
 ATATÜRK KÜLTÜR MERKEZİ SAHNESİ
-15 Aralık 2026 Salı 14:00 BEYAZ (DT Mutfak) (https://www.devtiyatro.gov.tr/oyunlar/beyaz)
 17 Aralık 2026 Perşembe 19:30 BEYAZ (https://www.devtiyatro.gov.tr/oyunlar/beyaz)
 18 Aralık 2026 Cuma 19:30 BEYAZ (https://www.devtiyatro.gov.tr/oyunlar/beyaz)
 19 Aralık 2026 Cumartesi 19:30 BEYAZ (https://www.devtiyatro.gov.tr/oyunlar/beyaz)
@@ -480,7 +462,6 @@ ERHAN GÖKGÜCÜ DT GENÇ SAHNE
 10 Ocak 2027 Pazar 14:00 ÇORAP GONZO (https://www.devtiyatro.gov.tr/oyunlar/cg)
 Kayseri
 KAYSERİ DEVLET TİYATROSU MÜDÜRLÜĞÜ SAHNESİ
-15 Aralık 2026 Salı 11:00 GÖLGENİN CANI (https://www.devtiyatro.gov.tr/oyunlar/golgenin-cani)
 16 Aralık 2026 Çarşamba 11:00 KAYIP RENKLER (https://www.devtiyatro.gov.tr/oyunlar/kayip-renkler)
 19 Aralık 2026 Cumartesi 14:00 KAFESTEN BİR KUŞ UÇTU (DT Mutfak) (https://www.devtiyatro.gov.tr/oyunlar/kafesten-bir-kus-uctu-)
 22 Aralık 2026 Salı 20:00 KAFESTEN BİR KUŞ UÇTU (https://www.devtiyatro.gov.tr/oyunlar/kafesten-bir-kus-uctu-)

@@ -2,8 +2,8 @@ KAYNAK: Ankara Büyükşehir etkinlikleri
 ADRES: https://www.ankara.bel.tr/etkinlikler
 
 Etkinlikler
-15 Aralık 2026 Salı
-1.2 &degC Çok Bulutlu (https://www.ankara.bel.tr/havadurumu)
+16 Aralık 2026 Çarşamba
+-3.3 &degC Açık (https://www.ankara.bel.tr/havadurumu)
 Online Numarataj Başvurusu (https://dijital.ankara.bel.tr/login)
 Başkent Tarım Destek (http://baskenttarim.ankara.bel.tr/)
 Başkent Mobil (https://baskentmobil.ankara.bel.tr/)

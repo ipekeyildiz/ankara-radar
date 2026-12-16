@@ -104,7 +104,7 @@ firma
 ana sektör
 2
 kampüs
-383
+385
 +
 haber ve duyuru
 110
@@ -190,9 +190,9 @@ Keçiören
 Gündem
 Teknokent’ten haberler.
 Tüm gündem → (https://www.ankarateknokent.com/gundem)
+16 Aralık 2026 Ankara Üniversitesi TEKMER’e Ziyaret (https://www.ankarateknokent.com/ankara-universitesi-tekmer-e-ziyaret)
+16 Aralık 2026 Ankara Üniversitesi Teknokent Olarak Ekip Toplantısı (https://www.ankarateknokent.com/ankara-universitesi-teknokent-olarak-ekip-toplantisi)
 8 Aralık 2026 Teknokent E-Bülten 10. Sayı (https://www.ankarateknokent.com/teknokent-e-bulten-10-sayi)
-26 Kasım 2026 Genel Müdürümüz UBUTA 2026 Final ve Ödül Töreni’nde Jüri Üyesi Olarak Yer Aldı (https://www.ankarateknokent.com/ostimtech-ubuta-2026-final-ve-odul-toreni)
-14 Kasım 2026 Ankara Üniversitesi Şırnak GO Açılış Çalışmaları Tüm Hızıyla Devam Ediyor (https://www.ankarateknokent.com/sirnak-universitesi-rektorunden-sirnak-go-ziyareti)
 Etkinlikler
 Son etkinlikler.
 Teknokent’te düzenlenen çalıştay, seminer ve buluşmalar.

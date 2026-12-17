@@ -26,7 +26,7 @@ import argparse
 import json
 import os
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -131,8 +131,14 @@ def kontrol(ham_yolu: Path) -> int:
 
 
 def nobetci() -> int:
-    """Çarşamba akşamı: bugünün ham dosyası gelmediyse Telegram'a uyarı gönderir."""
-    beklenen = veritabani.VERI_KLASORU / "ham" / f"{bugun().isoformat()}.json"
+    """
+    Çarşamba akşamı: o çarşambanın ham dosyası gelmediyse Telegram'a uyarı gönderir.
+    GitHub zamanlanmış işleri saatlerce geciktirebiliyor; nöbetçi gece yarısından sonra
+    çalışsa bile "bugün" yerine en son çarşambanın dosyasına bakar (sahte alarm olmasın).
+    """
+    gun = bugun()
+    carsamba = gun - timedelta(days=(gun.weekday() - 2) % 7)   # 2 = çarşamba
+    beklenen = veritabani.VERI_KLASORU / "ham" / f"{carsamba.isoformat()}.json"
     if beklenen.exists():
         log("Bu haftanın taraması gelmiş, sorun yok.")
         return 0

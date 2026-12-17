@@ -1,12 +1,13 @@
-# Çarşamba 20:30'da (İstanbul) bakar: Claude'un o günkü taraması geldi mi?
+# Çarşamba 20:47'de (İstanbul) bakar: Claude'un o günkü taraması geldi mi?
 # Gelmediyse Telegram'a uyarı gönderir — sistem sessizce susmasın diye.
-# GitHub saatleri UTC kullanır: İstanbul 20:30 = UTC 17:30.
+# GitHub saatleri UTC kullanır: İstanbul 20:47 = UTC 17:47.
+# GitHub geciktirip gece yarısından sonra çalıştırsa da radar.py en son çarşambaya bakar.
 
 name: Nöbetçi
 
 on:
   schedule:
-    - cron: "30 17 * * 3"   # 3 = çarşamba
+    - cron: "47 17 * * 3"   # 3 = çarşamba
   workflow_dispatch: {}
 
 jobs:

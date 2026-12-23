@@ -120,7 +120,7 @@ Acil Başvurular
 Başvuru Portalı (https://basvuru.cankaya.bel.tr/)
 Bebek Kütüphaneleri (https://basvuru.cankaya.bel.tr/bebekkutuphanesi)
 Cenaze İşlemleri (https://www.cankaya.bel.tr/hizmetler/cenaze-hizmeti)
-Çağrı Merkezi (https://bridge360.cankaya.bel.tr/web-ticket.html?tscf=1)
+Çağrı Merkezi (https://bridge360.cankaya.bel.tr/v2/web-ticket.html?tscf=1)
 Çocuk Atölyeleri (https://www.cankaya.bel.tr/hizmetler/cocuk-atolyeleri)
 Çocuk Hakları Birimi (https://www.cankaya.bel.tr/hizmetler/cocuk-haklari-birimi)
 Çocuk Meclisi (https://www.cankaya.bel.tr/hizmetler/cocuk-meclisi)
@@ -188,7 +188,7 @@ Acil Başvurular
 Başvuru Portalı (https://basvuru.cankaya.bel.tr/)
 Bebek Kütüphaneleri (https://basvuru.cankaya.bel.tr/bebekkutuphanesi)
 Cenaze İşlemleri (https://www.cankaya.bel.tr/hizmetler/cenaze-hizmeti)
-Çağrı Merkezi (https://bridge360.cankaya.bel.tr/web-ticket.html?tscf=1)
+Çağrı Merkezi (https://bridge360.cankaya.bel.tr/v2/web-ticket.html?tscf=1)
 Çocuk Atölyeleri (https://www.cankaya.bel.tr/hizmetler/cocuk-atolyeleri)
 Çocuk Hakları Birimi (https://www.cankaya.bel.tr/hizmetler/cocuk-haklari-birimi)
 Çocuk Meclisi (https://www.cankaya.bel.tr/hizmetler/cocuk-meclisi)
@@ -260,22 +260,22 @@ Merkezi
 444 06 01
 0505 167 19 67 (https://wa.me/905051671967)
 İletişim Formu (https://bridge360.cankaya.bel.tr/web-ticket.html?tscf=1)
+Kadın Emeği Yılbaşı Pazarı Kuğulu Park’ta (https://www.cankaya.bel.tr/haberler/kadin-emegi-yilbasi-pazari-kugulu-parkta)
+Kadın Emeği Yılbaşı Pazarı Kuğulu Park’ta
+27 Çankaya Evi ile Kentin Dört Bir Yanında Hizmet (https://www.cankaya.bel.tr/haberler/27-cankaya-evi-ile-kentin-dort-bir-yaninda-hizmet)
+27 Çankaya Evi ile Kentin Dört Bir Yanında Hizmet
 Çankaya’da Çocuklar Kütüphanelerde Öğreniyor, Oyunla Gelişiyor (https://www.cankaya.bel.tr/haberler/cankayada-cocuklar-kutuphanelerde-ogreniyor-oyunla-gelisiyor)
 Çankaya’da Çocuklar Kütüphanelerde Öğreniyor, Oyunla Gelişiyor
 Çankaya Belediyesi’nden Kesintisiz Asfalt Hizmeti (https://www.cankaya.bel.tr/haberler/cankaya-belediyesinden-kesintisiz-asfalt-hizmeti)
 Çankaya Belediyesi’nden Kesintisiz Asfalt Hizmeti
-Güner’in Tutukluluğunun 150. Gününde Dayanışma Buluşması (https://www.cankaya.bel.tr/haberler/gunerin-tutuklulugunun-150-gununde-dayanisma-bulusmasi)
-Güner’in Tutukluluğunun 150. Gününde Dayanışma Buluşması
-Çankaya Belediyesine Dünya Temizlik Günü Kapsamında Özel Ödül (https://www.cankaya.bel.tr/haberler/cankaya-belediyesine-dunya-temizlik-gunu-kapsaminda-ozel-odul)
-Çankaya Belediyesine Dünya Temizlik Günü Kapsamında Özel Ödül
 Haberler
 Tüm Haberler (https://www.cankaya.bel.tr/haberler)
 chevron_left
 chevron_right
+Kadın Emeği Yılbaşı Pazarı Kuğulu Park’ta (https://www.cankaya.bel.tr/haberler/kadin-emegi-yilbasi-pazari-kugulu-parkta)
+27 Çankaya Evi ile Kentin Dört Bir Yanında Hizmet (https://www.cankaya.bel.tr/haberler/27-cankaya-evi-ile-kentin-dort-bir-yaninda-hizmet)
 Çankaya’da Çocuklar Kütüphanelerde Öğreniyor, Oyunla Gelişiyor (https://www.cankaya.bel.tr/haberler/cankayada-cocuklar-kutuphanelerde-ogreniyor-oyunla-gelisiyor)
 Çankaya Belediyesi’nden Kesintisiz Asfalt Hizmeti (https://www.cankaya.bel.tr/haberler/cankaya-belediyesinden-kesintisiz-asfalt-hizmeti)
-Güner’in Tutukluluğunun 150. Gününde Dayanışma Buluşması (https://www.cankaya.bel.tr/haberler/gunerin-tutuklulugunun-150-gununde-dayanisma-bulusmasi)
-Çankaya Belediyesine Dünya Temizlik Günü Kapsamında Özel Ödül (https://www.cankaya.bel.tr/haberler/cankaya-belediyesine-dunya-temizlik-gunu-kapsaminda-ozel-odul)
 Öne Çıkan Hizmetler
 Çankaya Evleri (https://www.cankaya.bel.tr/cankaya-evleri)
 Kent Rehberi (https://kentrehberi.cankaya.bel.tr/)
@@ -302,8 +302,8 @@ Kültür Sanat Etkinlikleri
 Tümünü Gör → (https://www.cankaya.bel.tr/kultur-sanat)
 BİR ŞEHİR KURMAK: ANKARA 1923-1933 18.09.2026 (https://www.cankaya.bel.tr/kultur-sanat/bi-r-sehi-r-kurmak-ankara-1923-1933)
 Okan Koparan - Bir Kıyı Gezintisi 25.11.2026 (https://www.cankaya.bel.tr/kultur-sanat/okan-koparan-bir-kiyi-gezintisi)
-İz'lenim - Betül Küçük Çini Sergi 13.12.2026 (https://www.cankaya.bel.tr/kultur-sanat/i-z-lenim-betul-kucuk-cini-sergi)
-Komşu Köyün Delisi 16.12.2026 (https://www.cankaya.bel.tr/kultur-sanat/komsu-koyun-delisi)
+Boyalı Yüzlü Rahipler, Çocuk Keşişler 17.12.2026 (https://www.cankaya.bel.tr/kultur-sanat/boyali-yuzlu-rahipler-cocuk-kesisler)
+BRHD 56. Yıl Büyük Sergisi 19.12.2026 (https://www.cankaya.bel.tr/kultur-sanat/brhd-56-yil-buyuk-sergisi)
 Gerçekleşen Projeler
 Planlanan Projeler
 Devam Eden Projeler
@@ -335,6 +335,7 @@ Gece Kreşi (https://www.cankaya.bel.tr/projeler/gece-kresi)
 Abidin Paşa Köşkü Milli Mücadele Müzesi (https://www.cankaya.bel.tr/projeler/abidin-pasa-kosku-milli-mucadele-muzesi)
 Yaşamkent Çankaya Evi (https://www.cankaya.bel.tr/projeler/yasamkent-cankaya-evi)
 Ahmet Taner Kışlalı Spor Salonu Yenileme (https://www.cankaya.bel.tr/projeler/ahmet-taner-kislali-spor-salonu-yenileme)
+Ahlatlıbel Çankaya Evi (https://www.cankaya.bel.tr/projeler/ahlatlibel-cankaya-evi)
 Mehmet Kınacı Bağ Evi Müzesi (https://www.cankaya.bel.tr/projeler/mehmet-kinaci-bag-evi-projesi)
 Meral Gençler Alzheimer - Demans Gündüz Yaşam Merkezi (https://www.cankaya.bel.tr/projeler/meral-gencler-alzheimer-demans-gunduz-yasam-merkezi)
 Birlik Kapalı Pazaryeri (https://www.cankaya.bel.tr/projeler/birlik-kapali-pazaryeri)

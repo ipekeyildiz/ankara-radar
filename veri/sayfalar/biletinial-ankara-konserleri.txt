@@ -230,26 +230,22 @@ Mekan
 Tüm Mekanlar
 Mekan Seçiniz
 Tüm Mekanlar
-Ankara Devlet Halk Dansları Topluluğu Müdürlüğü
+Anadolu Müzik Kültürleri Derneği
+Devlet Halk Dansları Topluluğu
 Ankara Devlet Klasik Türk Müziği Korosu
 Ankara Devlet Sahne Sanatları Topluluğu
 Ankara Nefes Bar
 Ankara Route Sahnesi
 Ankara Simurg Oyuncuları Tiyatrosu
 ATO - Congresium Kongre ve Sergi Merkezi
-Azize Tereza Kilisesi
 Başkent Sanat Merkezi Nata Vega
 Büyük Ankara Kongre Merkezi
-CEPA Alışveriş Merkezi
 CerModern
 CSO ADA ANKARA
 Cumhurbaşkanlığı Senfoni Orkestrası Ankara
-Çankaya Belediyesi Atatürk Sanat Merkezi
 Çankaya Belediyesi Yılmaz Güney Sahnesi
 Etimesgut Bld. Korkut Ata Kültür ve Kongre Merkezi
-Gençlik Parkı Kültür Merkezi Necip Fazıl Salonu
 Gökyay Vakfı Satranç Müzesi
-Hall EV.ankara
 IF Ankara Performance Hall
 Jolly Joker Ankara
 Kulüp Müjgan Ankara
@@ -263,7 +259,6 @@ SAMM's Bistro
 Sheraton Ankara Hotel & Convention Center
 Tepe Prime Ankara
 Ve Sahne Panora
-Vivaldi Park Balo Otel
 Yenimahalle Nazım Hikmet Kültür Merkezi
 İçin Sonuç bulunamadı
 Tarih
@@ -304,7 +299,6 @@ Elektronik Müzik
 Elektronik Pop
 Enstrümantal
 Folk
-Geleneksel Müzik
 Halk Müziği
 Indie
 Indie Rock
@@ -323,10 +317,12 @@ Parti
 Piyano Resitali
 Pop
 Post-punk
-Reggae
 Rock
 Senfoni
+Senfonik Metal
+Senfonik Rock
 Synthpop
+Tribute Konser
 Türk Halk Müziği
 Türk Müziği
 Türkü
@@ -348,15 +344,6 @@ Tüm Filtreleri Temizle
 Etkinlikleri Göster
 Konserler
 Müzik
-Cem Adrian (https://biletinial.com/tr-tr/muzik/cem-adrian-jj)
-Jolly Joker Ankara
-18 Aralık
-Bir Alana Bir Bedava
-Başlangıç Fiyatı
-₺3000
-53 Yorum
-4,0
-Müzik
 Mahsun Kırmızıgül (https://biletinial.com/tr-tr/muzik/mahsun-kirmizigul)
 ATO - Congresium Kongre ve Sergi Merkezi
 29 Ocak 2027
@@ -366,41 +353,20 @@ Başlangıç Fiyatı
 89 Yorum
 4,9
 Müzik
+Ajda Pekkan (https://biletinial.com/tr-tr/muzik/ajda-pekkan-konseri)
+ATO - Congresium Kongre ve Sergi Merkezi
+6 Şubat 2027
+Başlangıç Fiyatı
+₺1400
+86 Yorum
+4,9
+Müzik
 Yüksek Sadakat (https://biletinial.com/tr-tr/muzik/yuksek-sadakat-jj)
 Jolly Joker Ankara
 12 Şubat 2027
 Bir Alana Bir Bedava
 Başlangıç Fiyatı
 ₺400
-Müzik
-Ayna Konseri (https://biletinial.com/tr-tr/muzik/ayna-konserii)
-Tepe Prime Ankara
-17 Aralık
-Başlangıç Fiyatı
-₺700
-251 Yorum
-5,0
-Müzik
-Arctic Monkeys Tribute (https://biletinial.com/tr-tr/muzik/arctic-monkeys-tribute-if)
-Kulüp Müjgan Ankara
-18 Aralık
-Aralıksız Aralık Kampanyası - %30 İndirim!
-Başlangıç Fiyatı
-₺450
-Müzik
-Berkay Konseri (https://biletinial.com/tr-tr/muzik/berkay-jj)
-Jolly Joker Ankara
-19 Aralık
-Bir Alana Bir Bedava
-Başlangıç Fiyatı
-₺3000
-Müzik
-Dolu Kadehi Ters Tut (https://biletinial.com/tr-tr/muzik/dolu-kadehi-ters-tut-jj)
-Jolly Joker Ankara
-20 Aralık
-Bir Alana Bir Bedava
-Başlangıç Fiyatı
-₺3000
 Müzik
 Emre Nalbantoğlu (https://biletinial.com/tr-tr/muzik/emre-nalbantoglu-if)
 IF Ankara Performance Hall
@@ -412,7 +378,7 @@ Ezginin Günlüğü (https://biletinial.com/tr-tr/muzik/ezginin-gunlugu)
 Birden fazla mekanda
 25 Aralık, 24 Ocak 2027
 Başlangıç Fiyatı
-₺500
+₺700
 348 Yorum
 4,5
 Müzik
@@ -450,7 +416,7 @@ Jolly Joker Ankara
 Bir Alana Bir Bedava
 Başlangıç Fiyatı
 ₺3000
-126 Yorum
+127 Yorum
 4,5
 Müzik
 Emre Fel (https://biletinial.com/tr-tr/muzik/emre-fel-konser)
@@ -466,7 +432,7 @@ Jolly Joker Ankara
 23 Ocak 2027
 Bir Alana Bir Bedava
 Başlangıç Fiyatı
-₺2500
+₺2750
 Müzik
 Serdar Ortaç Konseri (https://biletinial.com/tr-tr/muzik/serdar-ortac-konseri)
 ATO - Congresium Kongre ve Sergi Merkezi
@@ -496,14 +462,6 @@ Jolly Joker Ankara
 Başlangıç Fiyatı
 ₺2000
 Müzik
-Ajda Pekkan (https://biletinial.com/tr-tr/muzik/ajda-pekkan-konseri)
-ATO - Congresium Kongre ve Sergi Merkezi
-6 Şubat 2027
-Başlangıç Fiyatı
-₺1400
-86 Yorum
-4,9
-Müzik
 Flört Konseri (https://biletinial.com/tr-tr/muzik/flort)
 Kulüp Müjgan Ankara
 6 Şubat 2027
@@ -515,7 +473,7 @@ Jolly Joker Ankara
 7 Şubat 2027
 Bir Alana Bir Bedava
 Başlangıç Fiyatı
-₺2750
+₺3000
 73 Yorum
 3,7
 Müzik
@@ -549,12 +507,20 @@ Başlangıç Fiyatı
 65 Yorum
 4,6
 Müzik
+Ayna Konseri (https://biletinial.com/tr-tr/muzik/ayna-konserii)
+Tepe Prime Ankara
+29 Nisan 2027
+Başlangıç Fiyatı
+₺700
+274 Yorum
+5,0
+Müzik
 Kibariye & Hüsnü Şenlendirici (https://biletinial.com/tr-tr/muzik/kibariye-husnu-senlendirici-jj)
 Jolly Joker Ankara
 3 Şubat 2027
 Bir Alana Bir Bedava
 Başlangıç Fiyatı
-₺2750
+₺3000
 Müzik
 Ogün Sanlısoy (https://biletinial.com/tr-tr/muzik/ogun-sanlisoy-konser)
 Kulüp Müjgan Ankara
@@ -574,14 +540,6 @@ Kulüp Müjgan Ankara
 27 Şubat 2027
 Başlangıç Fiyatı
 ₺400
-Müzik
-Yeni Türkü Konseri (https://biletinial.com/tr-tr/muzik/yeni-turku-fthaydnypm)
-Birden fazla mekanda
-17 Aralık, 4 Şubat 2027
-Başlangıç Fiyatı
-₺700
-354 Yorum
-4,9
 Müzik
 90’lar Kafası: Nihat Sırdar (https://biletinial.com/tr-tr/muzik/90lar-kafasi-nihat-sirdar-jj)
 Jolly Joker Ankara
@@ -605,11 +563,27 @@ MEB Şura Salonu
 Başlangıç Fiyatı
 ₺1555
 Müzik
+Yeni Türkü Konseri (https://biletinial.com/tr-tr/muzik/yeni-turku-fthaydnypm)
+Etimesgut Bld. Korkut Ata Kültür ve Kongre Merkezi
+4 Şubat 2027
+Başlangıç Fiyatı
+₺1750
+387 Yorum
+4,9
+Müzik
+Hüsnü Arkan (https://biletinial.com/tr-tr/muzik/husnu-arkan-if)
+Kulüp Müjgan Ankara
+26 Mart 2027
+Başlangıç Fiyatı
+₺600
+142 Yorum
+4,8
+Müzik
 90'lar Türkçe Pop Partisi (https://biletinial.com/tr-tr/muzik/90-lar-turkce-pop-partisi-if)
 Birden fazla mekanda
-18 Aralık – 30 Ocak 2027 arası
+26 Aralık – 30 Ocak 2027 arası
 Başlangıç Fiyatı
-₺400
+₺300
 Müzik
 Cevdet Bağca Konseri (https://biletinial.com/tr-tr/muzik/cevdet-bagca-konseri)
 Başkent Sanat Merkezi Mor Salon
@@ -617,83 +591,103 @@ Başkent Sanat Merkezi Mor Salon
 Başlangıç Fiyatı
 ₺900
 Müzik
-Rumeli’den Balkanlar’a "Ortak Mirasın Ezgileri" (https://biletinial.com/tr-tr/muzik/rumeliden-balkanlara-ortak-mirasin-ezgileri-csoada)
+Güncel Gürsel Artıktay (https://biletinial.com/tr-tr/muzik/guncel-gursel-artiktay)
+IF Ankara Performance Hall
+1 Nisan 2027
+Başlangıç Fiyatı
+₺500
+Müzik
+CSO Sanatçılarıyla Bankkart Mavi Salon Konserleri - TRİO’İSM Haydn - Şostakoviç - Jalbert (https://biletinial.com/tr-tr/muzik/trioism-haydn-sostakovic-jalbert-cso)
+CSO ADA ANKARA Bankkart Mavi Salon
+23 Aralık
+Başlangıç Fiyatı
+₺150
+Müzik
+Musikimizin Şaheserleri (https://biletinial.com/tr-tr/muzik/musikimizin-saheserleri-csoada-)
 CSO ADA ANKARA Tarihi Salon
-17 Aralık
+23 Aralık
 Başlangıç Fiyatı
 ₺130
 Müzik
-Sedat Yüce ile Büyük Yeni Yıl Konseri - Her Telden En Sevdiğimiz Şarkılar (https://biletinial.com/tr-tr/muzik/sedat-yuce-ile-buyuk-yeni-yil-konseri-her-telden-en-sevdigimiz-sarkilar-csoada)
-CSO ADA ANKARA Ziraat Bankası Ana Salon
-17 Aralık
-Başlangıç Fiyatı
-₺400
-Müzik
-Kırşehir Abdalları Konseri (https://biletinial.com/tr-tr/muzik/kirsehir-abdallari-konseri)
-Başkent Sanat Merkezi Mor Salon
-17 Aralık
-Başlangıç Fiyatı
-₺740
-Müzik
-Demet Akalın Konseri (https://biletinial.com/tr-tr/muzik/demet-akalin-konseri-major)
-CEPA Alışveriş Merkezi
-18 Aralık
+Aşk ile Türküler ve Deyişler - 4 (https://biletinial.com/tr-tr/muzik/ask-ile-turkuler-ve-deyisler-dort)
+Yılmaz Güney Sahnesi
+23 Aralık
 Başlangıç Fiyatı
 ₺600
 Müzik
-Cumhurbaşkanlığı Senfoni Orkestrası Konserleri - BRAHMS İsmet İnönü’nün Anısına (https://biletinial.com/tr-tr/muzik/cumhurbaskanligi-senfoni-orkestrasi-konserleri-brahms-ismet-inonunun-anisina-cso)
+Juke Box Pop Korosu (https://biletinial.com/tr-tr/muzik/juke-box-pop-korosu)
+Tepe Prime Ankara
+23 Aralık
+Başlangıç Fiyatı
+₺500
+Müzik
+Murat Yılmazyıldırım Konseri (https://biletinial.com/tr-tr/muzik/murat-yilmazyildirim-konseri)
+Ankara Nefes Bar
+23 Aralık
+Aralıksız Aralık Kampanyası - %30 İndirim!
+Başlangıç Fiyatı
+₺750
+Müzik
+Cumhurbaşkanlığı Senfoni Orkestrası DenizBank Konserleri “Yeni Yıl Özel Konseri” (https://biletinial.com/tr-tr/muzik/cso-denizbank-konserleri-yeni-yil-ozel-konseri-cso)
 CSO ADA ANKARA Ziraat Bankası Ana Salon
-18 Aralık
+24, 25 Aralık
 Başlangıç Fiyatı
 ₺75
 Müzik
-Yeni Yıl Konseri (https://biletinial.com/tr-tr/muzik/yeni-yil-konseri-karan)
-Azize Tereza Kilisesi
-18 Aralık
+Devlet Çoksesli Korosu & Orkestra Akademik Başkent DenizBank Konserleri "Dona Nobis Pacem" (https://biletinial.com/tr-tr/muzik/devlet-coksesli-korosu-ve-orkestra-akademik-baskent-denizbank-konserleri-csoada)
+CSO ADA ANKARA Tarihi Salon
+24 Aralık
 Başlangıç Fiyatı
-₺250
+₺130
 Müzik
-Aydın Kahya Band (https://biletinial.com/tr-tr/muzik/aydin-kahya-band)
-SAMM's Bistro
-18 Aralık
+Elif Canfeza Quartet - Way Out (https://biletinial.com/tr-tr/muzik/elif-canfeza-quartet-way-out)
+Last Penny Büklüm
+24 Aralık
 Başlangıç Fiyatı
-₺850
+₺950
 Müzik
-Âşıktan Mektuplar - Anadolu Âşıklık Geleneği (https://biletinial.com/tr-tr/muzik/asiktan-mektuplar-anadolu-asiklik-gelenegi)
-Gençlik Parkı Necip Fazıl Kısakürek Kültür Merkezi
-18 Aralık
+Berkay Özkan - Klasikten Caza, Makamdan Avangarda: Polonez ve 20.yüzyıl Sonatinleri (https://biletinial.com/tr-tr/muzik/berkay-ozhan-piyano-resitali)
+Room Galleria Ankara
+25 Aralık
 Başlangıç Fiyatı
-₺650
+₺500
 Müzik
-Soul Grinders (https://biletinial.com/tr-tr/muzik/soul-grinders)
+Aşk Özünden “Erol Parlak Özel Konseri“ (https://biletinial.com/tr-tr/muzik/ask-ozunden-csoada)
+CSO ADA ANKARA Tarihi Salon
+25 Aralık
+Başlangıç Fiyatı
+₺130
+Müzik
+Kökler ve Ateş (https://biletinial.com/tr-tr/muzik/kokler-ve-ates-adsst)
+Çankaya Belediyesi Atatürk SM Mavi Salon
+25 Aralık
+Başlangıç Fiyatı
+₺150
+Müzik
+Çelik (https://biletinial.com/tr-tr/muzik/celik-jj)
+Jolly Joker Ankara
+25 Aralık
+Bir Alana Bir Bedava
+Başlangıç Fiyatı
+₺3000
+Müzik
+Berkcan Demir (https://biletinial.com/tr-tr/muzik/berkcan-demir)
 The Clubhouse Jazz Bar
-18 Aralık
+25 Aralık
 Başlangıç Fiyatı
-₺700
+₺600
 Müzik
-Bremen Mızıkacıları Şarkılar Ülkesinde (https://biletinial.com/tr-tr/muzik/bremen-mizikacilari-sarkilar-ulkesinde-csoada)
-CSO ADA ANKARA Bankkart Mavi Salon
-19 Aralık
-Başlangıç Fiyatı
-₺430
-Müzik
-Anadolu Uygarlıklarına Zamanda Yolculuk: Seramik Ve Keramik Bezemelerini Keşfedelim (https://biletinial.com/tr-tr/muzik/anadolu-uygarliklarina-zamanda-yolculuk-seramik-ve-keramik-bezemelerini-kesfedelim-csoada)
+Yeni Yılı Kapımızda Karşılayalım! (https://biletinial.com/tr-tr/muzik/yeni-yili-kapimizda-karsilayalim-csoada)
 CSO ADA ANKARA FUAYE Çocuk Atölyesi
-19 Aralık
+26 Aralık
 Başlangıç Fiyatı
 ₺480
 Müzik
-Küçük Kurbağa Müzikli Danslı Çocuk Oyunu (https://biletinial.com/tr-tr/muzik/kucuk-kurbaga-muzikli-dansli-cocuk-oyunu-csoada)
+İnteraktif Bilim Show (https://biletinial.com/tr-tr/muzik/interaktif-bilim-show-csoada)
 CSO ADA ANKARA FUAYE Alanı
-19 Aralık
+26 Aralık
 Başlangıç Fiyatı
 ₺480
-Müzik
-Şan ve Piyano Resitali (https://biletinial.com/tr-tr/muzik/san-ve-piyano-resitali)
-Gökyay Vakfı Satranç Müzesi
-19 Aralık
-Başlangıç Fiyatı
-₺400
 Tüm etkinlikler yüklendi.
 Oyna
 ✕

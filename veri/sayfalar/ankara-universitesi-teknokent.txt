@@ -36,7 +36,6 @@ Tüm programlar (https://www.ankarateknokent.com/programlar)
 Kuluçka (https://www.ankarateknokent.com/program/program-incubation)
 Prototip Lab (https://www.ankarateknokent.com/program/program-prototype)
 Teknoloji transferi (https://www.ankarateknokent.com/program/program-transfer)
-Şırnak Girişim Ofisi (https://www.ankarateknokent.com/sirnak)
 Firmalar (https://www.ankarateknokent.com/firmalar)
 Firma rehberi (https://www.ankarateknokent.com/firmalar)
 Teknokent’e başvuru (https://www.ankarateknokent.com/basvuru)
@@ -221,7 +220,6 @@ Online başvuru (https://argeportal.ankarateknokent.com/onbasvuruformu)
 Kariyer Portalı: iş ve staj (https://www.ankarateknokent.com/kariyer)
 Firma rehberi (https://www.ankarateknokent.com/firmalar)
 Programlar (https://www.ankarateknokent.com/programlar)
-Şırnak Girişim Ofisi (https://www.ankarateknokent.com/sirnak)
 Bize ulaşın
 Bahçelievler Mah. Dr. Cevdet Kara Cad. No: 35, A Blok, Gölbaşı / Ankara
 0 (312) 485 37 18

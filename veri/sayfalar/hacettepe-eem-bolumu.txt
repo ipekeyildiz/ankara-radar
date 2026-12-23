@@ -165,12 +165,12 @@ HÜ Bilgi Edinme Birimi (https://beb.hacettepe.edu.tr)
 HÜ Mevlana Değişim Programı Koordinatörlüğü (https://mevlana.hacettepe.edu.tr)
 Diğer haberler
 Arşiv haberler (https://www.ee.hacettepe.edu.tr/?link=archivedNews&lang=t)
+2025 Hacettepe Ödülleri’nde Bölümümüzden Çifte Başarı (https://www.ee.hacettepe.edu.tr/?link=news&sublink=868&lang=t)
 Hacettepe İHA Topluluğu SUAS 2026 Yarışması'nda Dünya İkincisi Oldu (https://www.ee.hacettepe.edu.tr/?link=news&sublink=861&lang=t)
 Prof. Dr. Ali Ziya Alkar’ın Projesine TÜBİTAK 1001 Desteği: FPGA Tabanlı Deterministik Nöroplastisite (https://www.ee.hacettepe.edu.tr/?link=news&sublink=852&lang=t)
 Prof. Dr. Uğur Baysal'ın Projesine TÜSEB ARGEB Desteği: Sırt ve Bel Ağrılarını Kronikleşmeden Azaltacak Taşınabilir Biyomedikal Cihaz Geliştirilmesi (https://www.ee.hacettepe.edu.tr/?link=news&sublink=842&lang=t)
 Doç. Dr. İsmail Uyanık'ın Projesine TÜSEB ARGEB Desteği: EEG ve Göz Takibi ile Güvenilir İletişim Sistemi (https://www.ee.hacettepe.edu.tr/?link=news&sublink=841&lang=t)
 Bölümümüz son sınıf öğrencilerinin bitirme projeleri sergisi başarıyla gerçekleştirildi (https://www.ee.hacettepe.edu.tr/?link=news&sublink=843&lang=t)
-Mühendislik Fakültesi Bitirme Projeleri Yarışması'nda Öğrencilerimizin Başarısı: Birincilik ve Üçüncülük Elektrik ve Elektronik Mühendisliği'nin (https://www.ee.hacettepe.edu.tr/?link=news&sublink=840&lang=t)
 Videolar
 Diğer videolar (https://www.youtube.com/@hueemb/videos)
 Prof. Dr. Atila Yılmaz’ın Öğrencilerimizle Sohbeti (https://youtu.be/UJ0prW5AXbU)
@@ -181,6 +181,8 @@ Hocalarımızın gözünden Hacettepe Elektrik ve Elektronik Mühendisliği Böl
 Mezunlarımızın gözünden Hacettepe Elektrik ve Elektronik Mühendisliği Bölümü (https://youtu.be/a6pS64vbULo)
 Duyurular
 Arşiv duyurular (https://www.ee.hacettepe.edu.tr/?link=archivedAnno&lang=t)
+40. Yıl Mezuniyet Töreni: 1982 ve öncesi girişli mezunlarımızla buluşma! (https://www.ee.hacettepe.edu.tr/?link=anno&sublink=872&lang=t)
+2026-2027 Akademik Yılı Güz Dönemi son hafta etkinlikleri (https://www.ee.hacettepe.edu.tr/?link=anno&sublink=871&lang=t)
 2025-2026 Bahar Döneminde bölümümüzde açılması planlanan lisans ve yüksek lisans dersleri (https://www.ee.hacettepe.edu.tr/?link=anno&sublink=859&lang=t)
 ÖNEMLİ: Yeni veya daha önce STAR şifresi almamış lisans ve lisansüstü öğrencilerimizin dikkatine (https://www.ee.hacettepe.edu.tr/?link=anno&sublink=753&lang=t)
 Akademik Pozisyon Olanakları (https://www.ee.hacettepe.edu.tr/?link=anno&sublink=436&lang=t)
@@ -200,6 +202,13 @@ Pazar
 Ocak
 17
 Genel Sınavlar
+Perşembe
+Ocak
+07
+Pazartesi
+Ocak
+18
+Bu tarihler içinde bir Doktora Tez Savunması, dört Yüksek Lisans ELE800 Semineri ve iki Yüksek Lisans ELE699 Semineri bulunmaktadır. Detay için lütfen tıklayınız. Tez savunmaları ve seminerler tüm ilgilenenlere açıktır. (https://www.ee.hacettepe.edu.tr/?link=304600&lang=t)
 Pazartesi
 Ocak
 25
@@ -211,21 +220,14 @@ Cuma
 Şubat
 05
 Bahar Yarıyılı Yandal / Çift Anadal Son Başvuru Tarihi
-Çarşamba
-Şubat
-10
-Cuma
-Şubat
-12
-Ders Kayıt Haftası
 Diğer haberler
 Arşiv haberler (https://www.ee.hacettepe.edu.tr/?link=archivedNews&lang=t)
+2025 Hacettepe Ödülleri’nde Bölümümüzden Çifte Başarı (https://www.ee.hacettepe.edu.tr/?link=news&sublink=868&lang=t)
 Hacettepe İHA Topluluğu SUAS 2026 Yarışması'nda Dünya İkincisi Oldu (https://www.ee.hacettepe.edu.tr/?link=news&sublink=861&lang=t)
 Prof. Dr. Ali Ziya Alkar’ın Projesine TÜBİTAK 1001 Desteği: FPGA Tabanlı Deterministik Nöroplastisite (https://www.ee.hacettepe.edu.tr/?link=news&sublink=852&lang=t)
 Prof. Dr. Uğur Baysal'ın Projesine TÜSEB ARGEB Desteği: Sırt ve Bel Ağrılarını Kronikleşmeden Azaltacak Taşınabilir Biyomedikal Cihaz Geliştirilmesi (https://www.ee.hacettepe.edu.tr/?link=news&sublink=842&lang=t)
 Doç. Dr. İsmail Uyanık'ın Projesine TÜSEB ARGEB Desteği: EEG ve Göz Takibi ile Güvenilir İletişim Sistemi (https://www.ee.hacettepe.edu.tr/?link=news&sublink=841&lang=t)
 Bölümümüz son sınıf öğrencilerinin bitirme projeleri sergisi başarıyla gerçekleştirildi (https://www.ee.hacettepe.edu.tr/?link=news&sublink=843&lang=t)
-Mühendislik Fakültesi Bitirme Projeleri Yarışması'nda Öğrencilerimizin Başarısı: Birincilik ve Üçüncülük Elektrik ve Elektronik Mühendisliği'nin (https://www.ee.hacettepe.edu.tr/?link=news&sublink=840&lang=t)
 Videolar
 Prof. Dr. Atila Yılmaz’ın Öğrencilerimizle Sohbeti (https://youtu.be/UJ0prW5AXbU)
 Bölüm Tanıtım Videosu 2026 (https://youtu.be/kc_U7P3xmyM)

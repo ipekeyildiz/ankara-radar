@@ -3,7 +3,7 @@ ADRES: https://www.ankara.bel.tr/etkinlikler
 
 Etkinlikler
 23 Aralık 2026 Çarşamba
-6.7 &degC Parçalı Bulutlu (https://www.ankara.bel.tr/havadurumu)
+3.6 &degC Açık (https://www.ankara.bel.tr/havadurumu)
 Online Numarataj Başvurusu (https://dijital.ankara.bel.tr/login)
 Başkent Tarım Destek (http://baskenttarim.ankara.bel.tr/)
 Başkent Mobil (https://baskentmobil.ankara.bel.tr/)

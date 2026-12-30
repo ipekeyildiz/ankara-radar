@@ -76,166 +76,166 @@ Tür Seçin
 Konser
 Büyüklere
 Çocuklara
-PİNOKYO
-24.12.2026
-•
-10:30
-SAMSUN
-AYDIN GÜN SALONU
-Bilet Al (https://biletinial.com/opera-bale/pinokyo-samsun-dob)
-Detay (https://www.operabale.gov.tr/eser/pinokyo-3177)
-FINDIKKIRAN
-24.12.2026
-•
-20:00
-ANKARA
-ATATÜRK SANAT MERKEZİ ÇANKAYA KIRMIZI SALON
-Bilet Al (https://biletinial.com/opera-bale/findikkiran-adob)
-Detay (https://www.operabale.gov.tr/eser/findikkiran-114)
-FAUST
-24.12.2026
-•
-20:00
-İSTANBUL
-AKM TÜRK TELEKOM OPERA SALONU
-Bilet Al (https://biletinial.com/tr-tr/etkinlik-takvimi/713)
-Detay (https://www.operabale.gov.tr/eser/faust-1648)
-FİGARO'NUN DÜĞÜNÜ
-24.12.2026
-•
-20:00
-İZMİR
-BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU
-Bilet Al (https://biletinial.com/opera-bale/figaronun-dugunu-izmir-dob)
-Detay (https://www.operabale.gov.tr/eser/figaronun-dugunu-252)
-CARMINA BURANA
-24.12.2026
-•
-20:00
-ANTALYA
-ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ
-Bilet Al (https://biletinial.com/opera-bale/carmina-burana-antalya-dob)
-Detay (https://www.operabale.gov.tr/eser/carmina-burana-3389)
-DELİRİYUM
-25.12.2026
-•
-20:00
-İSTANBUL
-KADIKÖY BELEDİYESİ SÜREYYA OPERASI
-Bilet Al (https://biletinial.com/opera-bale/deliriyum-istanbul-dob)
-Detay (https://www.operabale.gov.tr/eser/deliriyum-3142)
-MDT GANGSTER
-25.12.2026
-•
-20:00
-ANKARA
-ATATÜRK SANAT MERKEZİ ÇANKAYA KIRMIZI SALON
-Bilet Al (https://biletinial.com/opera-bale/gangster-adob)
-Detay (https://www.operabale.gov.tr/eser/mdt-gangster-2262)
-KADIN AŞKI VE HAYAT
-25.12.2026
-•
-20:00
-ANKARA
-CSO ADA ANKARA MAVİ SALON
-Bilet Al (https://biletinial.com/opera-bale/kadin-aski-ve-hayat-ankara-dob)
-Detay (https://www.operabale.gov.tr/eser/kadin-aski-ve-hayat-3105)
-ÇOCUKLAR İÇİN MÜZİK VE OPERA
-26.12.2026
-•
-13:00
-ANKARA
-CSO ADA ANKARA MAVİ SALON
-Bilet Al (https://biletinial.com/opera-bale/cocuklar-icin-muzik-ve-opera)
-Detay (https://www.operabale.gov.tr/eser/cocuklar-icin-muzik-ve-opera-2865)
-FAUST
-26.12.2026
-•
-15:00
-İSTANBUL
-AKM TÜRK TELEKOM OPERA SALONU
-Bilet Al (https://biletinial.com/tr-tr/etkinlik-takvimi/713)
-Detay (https://www.operabale.gov.tr/eser/faust-1648)
-FİGARO'NUN DÜĞÜNÜ
-26.12.2026
-•
-15:00
-İZMİR
-BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU
-Bilet Al (https://biletinial.com/opera-bale/figaronun-dugunu-izmir-dob)
-Detay (https://www.operabale.gov.tr/eser/figaronun-dugunu-252)
-FINDIKKIRAN
-26.12.2026
-•
-15:00
-MERSİN
-MERSİN OPERA BÜYÜK SAHNE
-Bilet Al (https://biletinial.com/opera-bale/findikkiran-mersin-dob)
-Detay (https://www.operabale.gov.tr/eser/findikkiran-1409)
 YENİ YIL KONSERİ
-26.12.2026
+30.12.2026
 •
 20:00
-SAMSUN
-AYDIN GÜN SALONU
-Bilet Al (https://biletinial.com/opera-bale/yeni-yil-konseri-samdob)
-Detay (https://www.operabale.gov.tr/eser/yeni-yil-konseri-659)
-HEKİMOĞLU
-26.12.2026
+İSTANBUL
+AKM TÜRK TELEKOM OPERA SALONU
+Bilet Al (https://biletinial.com/opera-bale/yeni-yil-idob-akm)
+Detay (https://www.operabale.gov.tr/eser/yeni-yil-konseri-186)
+YENİ YIL KONSERİ
+30.12.2026
+•
+20:00
+İZMİR
+BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU
+Bilet Al (https://biletinial.com/opera-bale/yeni-yil-konseri-izdob)
+Detay (https://www.operabale.gov.tr/eser/yeni-yil-konseri-104)
+YENİ YIL KONSERİ
+30.12.2026
 •
 20:00
 ANKARA
 OPERA SAHNESİ
-Bilet Al (https://biletinial.com/opera-bale/hekimoglu-ankara-dob)
-Detay (https://www.operabale.gov.tr/eser/hekimoglu-3377)
-YILBAŞI KONSERİ
-26.12.2026
+Bilet Al (https://biletinial.com/opera-bale/yeni-yil-konseri-adob)
+Detay (https://www.operabale.gov.tr/eser/yeni-yil-konseri-538)
+YENİ YIL KONSERİ
+02.01.2027
 •
 20:00
+İSTANBUL
+AKM TÜRK TELEKOM OPERA SALONU
+Bilet Al (https://biletinial.com/opera-bale/yeni-yil-idob-akm)
+Detay (https://www.operabale.gov.tr/eser/yeni-yil-konseri-186)
+FİGARO'NUN DÜĞÜNÜ
+02.01.2027
+•
+20:00
+İZMİR
+BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU
+Bilet Al (https://biletinial.com/opera-bale/figaronun-dugunu-izmir-dob)
+Detay (https://www.operabale.gov.tr/eser/figaronun-dugunu-252)
+AKDENİZ’DE UYANIŞ 1922
+03.01.2027
+•
+20:00
+MERSİN
+MERSİN OPERA BÜYÜK SAHNE
+Bilet Al (https://biletinial.com/opera-bale/akdenizde-uyanis-3-ocak-1922-mersin-dob)
+Detay (https://www.operabale.gov.tr/eser/akdenizde-uyanis-1922-3265)
+MÜZE KONSERİ
+04.01.2027
+•
+14:00
+ANTALYA
+SUNA & İNAN KIRAÇ KALEİÇİ MÜZESİ
+Bilet Al (https://biletinial.com/opera-bale/muze-konseri-ant-dob)
+Detay (https://www.operabale.gov.tr/eser/muze-konseri-1164)
+YENİ YIL KONSERİ
+04.01.2027
+•
+20:00
+ANKARA
+CSO ADA ANA SALON
+Bilet Al (https://biletinial.com/opera-bale/yeni-yil-konseri-adob)
+Detay (https://www.operabale.gov.tr/eser/yeni-yil-konseri-538)
+FİGARO'NUN DÜĞÜNÜ
+04.01.2027
+•
+20:00
+İZMİR
+BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU
+Bilet Al (https://biletinial.com/opera-bale/figaronun-dugunu-izmir-dob)
+Detay (https://www.operabale.gov.tr/eser/figaronun-dugunu-252)
+MÜZE KONSERİ "ÇOCUKLAR İÇİN MÜZİK VE OPERA"
+05.01.2027
+•
+13:00
+ANKARA
+CUMHURİYET MÜZESİ
+Bilet Al (https://biletinial.com/opera-bale/cocuklar-icin-muzik-ve-opera)
+Detay (https://www.operabale.gov.tr/eser/muze-konseri-cocuklar-icin-muzik-ve-opera-2812)
+MOZART AKŞAMI ''GENÇ YETENEKLER''
+05.01.2027
+•
+20:00
+İZMİR
+ELHAMRA SAHNESİ
+Bilet Al (https://biletinial.com/tr-tr/opera-bale/mozart-aksami-genc-yetenekler-izmir-dob)
+Detay (https://www.operabale.gov.tr/eser/mozart-aksami-genc-yetenekler-3438)
+FINDIKKIRAN
+05.01.2027
+•
+20:00
+MERSİN
+MERSİN OPERA BÜYÜK SAHNE
+Bilet Al (https://biletinial.com/opera-bale/findikkiran-mersin-dob)
+Detay (https://www.operabale.gov.tr/eser/findikkiran-1409)
+PİNOKYO.EXE
+05.01.2027
+•
+20:00
+İSTANBUL
+KADIKÖY BELEDİYESİ SÜREYYA OPERASI
+Bilet Al (https://biletinial.com/opera-bale/pinokyo-istanbul-dob)
+Detay (https://www.operabale.gov.tr/eser/pinokyoexe-3257)
+OKULUMUZ ORMAN
+06.01.2027
+•
+11:00
 ANTALYA
 ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ
-Bilet Al (https://biletinial.com/opera-bale/yilbasi-konseri-antalya-dob)
-Detay (https://www.operabale.gov.tr/eser/yilbasi-konseri-3247)
-KÜÇÜK PRENS
-27.12.2026
-•
-13:00, 16:00
-İSTANBUL
-KADIKÖY BELEDİYESİ SÜREYYA OPERASI
-Bilet Al (https://biletinial.com/opera-bale/kucuk-prens-istanbul-dob)
-Detay (https://www.operabale.gov.tr/eser/kucuk-prens-3354)
-TEHLİKELİ OYUN-DELİ DUMRUL
-28.12.2026
-•
-20:00
-İSTANBUL
-KADIKÖY BELEDİYESİ SÜREYYA OPERASI
-Bilet Al (https://biletinial.com/opera-bale/tehlikeli-oyun-deli-dumrul-istanbul-dob)
-Detay (https://www.operabale.gov.tr/eser/tehlikeli-oyun-deli-dumrul-3225)
+Bilet Al (https://biletinial.com/opera-bale/okulumuz-orman-antalya-dob)
+Detay (https://www.operabale.gov.tr/eser/okulumuz-orman-3425)
 LE NOZZE DI FIGARO ''FİGARO’NUN DÜĞÜNÜ''
-28.12.2026
+06.01.2027
 •
 20:00
 ANKARA
 OPERA SAHNESİ
 Bilet Al (https://biletinial.com/tr-tr/etkinlik-takvimi/713)
 Detay (https://www.operabale.gov.tr/eser/le-nozze-di-figaro-figaronun-dugunu-3373)
-YENİ YIL KONSERİ
-28.12.2026
+LUCIA DI LAMMERMOOR
+06.01.2027
 •
 20:00
-SAMSUN
-AYDIN GÜN SALONU
-Bilet Al (https://biletinial.com/opera-bale/yeni-yil-konseri-samdob)
-Detay (https://www.operabale.gov.tr/eser/yeni-yil-konseri-659)
-YILBAŞI KONSERİ
-28.12.2026
+İSTANBUL
+AKM TÜRK TELEKOM OPERA SALONU
+Bilet Al (https://biletinial.com/opera-bale/lucia-di-lammermoor-idob-akm)
+Detay (https://www.operabale.gov.tr/eser/lucia-di-lammermoor-3341)
+OKULUMUZ ORMAN
+07.01.2027
 •
-20:00
+11:00
 ANTALYA
 ANTALYA HAŞİM İŞÇAN KÜLTÜR MERKEZİ
-Bilet Al (https://biletinial.com/opera-bale/yilbasi-konseri-antalya-dob)
-Detay (https://www.operabale.gov.tr/eser/yilbasi-konseri-3247)
+Bilet Al (https://biletinial.com/opera-bale/okulumuz-orman-antalya-dob)
+Detay (https://www.operabale.gov.tr/eser/okulumuz-orman-3425)
+FREKANS
+07.01.2027
+•
+20:00
+ANKARA
+OPERA SAHNESİ
+Bilet Al (https://biletinial.com/opera-bale/frekans-ankara-dob)
+Detay (https://www.operabale.gov.tr/eser/frekans-3288)
+FINDIKKIRAN
+07.01.2027
+•
+20:00
+MERSİN
+MERSİN OPERA BÜYÜK SAHNE
+Bilet Al (https://biletinial.com/opera-bale/findikkiran-mersin-dob)
+Detay (https://www.operabale.gov.tr/eser/findikkiran-1409)
+AFİFE
+07.01.2027
+•
+20:00
+İSTANBUL
+AKM TÜRK TELEKOM OPERA SALONU
+Bilet Al (https://biletinial.com/opera-bale/afife-idob-akm)
+Detay (https://www.operabale.gov.tr/eser/afife-1126)
 Program
 Program (https://www.operabale.gov.tr/program)
 Festivaller & Yarışmalar

@@ -53,6 +53,18 @@ TOPLUMSAL KATKI (http://toplumsalkatki.ankara.edu.tr/)
 Duyurular (https://www.ankara.edu.tr/kategori/duyurular/1)
 Kurum Dışı Duyurular
 Kurum Dışı Duyurular
+1709-EUREKA-EUROSTARS 2027 Yılı 1. Çağrısı Açıldı (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/duyuru/1709-eureka-eurostars-2027-yili-1-cagrisi-acildi)
+30 Aralık 2026
+Kurum Dışı Duyurular
+2537 TÜBİTAK–Çek Bilimler Akademisi (CAS) İkili İşbirliği Programı 2026 Yılı Başvuru Sonuçları Açıklandı (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/duyuru/2537-tubitak-cek-bilimler-akademisi-cas-ikili-isbirligi-programi-2026-yili-basvuru-sonuclari-aciklandi)
+30 Aralık 2026
+Kurum Dışı Duyurular
+1007 Programı Görünmezlik Yeteneği (GÖLGE) Projesi Çağrısı Açıldı (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/duyuru/1007-programi-gorunmezlik-yetenegi-golge-projesi-cagrisi-acildi)
+25 Aralık 2026
+Kurum Dışı Duyurular
+2568 TÜBİTAK-Çin Bilimler Akademisi (CAS) İkili İşbirliği Programı 2026 Yılı Başvuru Sonuçları Açıklandı (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/duyuru/2568-tubitak-cin-bilimler-akademisi-cas-ikili-isbirligi-programi-2026-yili-basvuru-sonuclari-aciklandi)
+25 Aralık 2026
+Kurum Dışı Duyurular
 2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/duyuru/2523-tubitak-kore-ulusal-arastirma-vakfi-nrf-ikili-isbirligi-programi-basvuru-sonuclari-aciklandi)
 22 Aralık 2026
 Kurum Dışı Duyurular
@@ -100,18 +112,6 @@ Kurum Dışı Duyurular
 Kurum Dışı Duyurular
 4005-Yenilikçi Eğitim Uygulamaları Destekleme Programı’nın 14. Çağrısı Yayınlandı (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/duyuru/4005-yenilikci-egitim-uygulamalari-destekleme-programinin-14-cagrisi-yayinlandi)
 13 Kasım 2026
-Kurum Dışı Duyurular
-4004-Doğa Eğitimi ve Bilim Okulları Destekleme Programı’nın 20. Dönem Çağrısı Yayınlandı (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/duyuru/4004-doga-egitimi-ve-bilim-okullari-destekleme-programinin-20-donem-cagrisi-yayinlandi)
-13 Kasım 2026
-Kurum Dışı Duyurular
-4006-TÜBİTAK Bilim Fuarları Destekleme Programı 13. Dönem Çağrılarının Başvuru Süresi Uzatıldı (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/duyuru/4006-tubitak-bilim-fuarlari-destekleme-programi-13-donem-cagrilarinin-basvuru-suresi-uzatildi)
-10 Kasım 2026
-Kurum Dışı Duyurular
-Kişiselleştirilmiş Tıp Avrupa Ortaklığı 2027 Yılı Çağrısı Açıldı (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/duyuru/kisisellestirilmis-tip-avrupa-ortakligi-2027-yili-cagrisi-acildi)
-10 Kasım 2026
-Kurum Dışı Duyurular
-1507-KOBİ Ar-Ge Başlangıç Destek Programı ve 1707-Siparişe Dayalı Ar-Ge Projeleri için KOBİ Destekleme Programı 2026 Yılı Çağrılarının Süresi Uzatıldı (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/duyuru/1507-kobi-ar-ge-baslangic-destek-programi-ve-1707-siparise-dayali-ar-ge-projeleri-icin-kobi-destekleme-programi-2026-yili-cagrilarinin-suresi-uzatildi)
-09 Kasım 2026
 1 (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/1)
 2 (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/2)
 3 (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duyurular/3)
@@ -165,15 +165,12 @@ Akademik Programlar (https://www.ankara.edu.tr/kategori/duyurular/kurum-disi-duy
 Eğitim ve Öğretim (https://oidb.ankara.edu.tr/)
 Akademik Kaynaklar (https://dspace.ankara.edu.tr/home)
 MOBİL UYGULAMALAR
-App Store'dan
-İndirin
-Google Play'den
-İndirin
+App Store'dan İndirin (https://apps.apple.com/uz/app/ankara-universitesi/id6737031199)
+Google Play'den İndirin (https://play.google.com/store/apps/details?id=com.ankarauni.au_mobile_v2&hl=tr)
 SOSYAL MEDYA
-Kampüslerimizi keşfedin
-Ankara Üniversitesi Harita
-Akademik Takvim
-OBS
+Kampüslerimizi keşfedin Ankara Üniversitesi Harita (https://harita.ankara.edu.tr/)
+Akademik Takvim (https://oidb.ankara.edu.tr/wp-content/uploads/sites/91/2026/05/2026-2027_Yili_Akademik_Takvimi.pdf)
+OBS (https://oidb.ankara.edu.tr/)
 Yapay Zekâ İçerik Kullanım Politikası (https://www.ankara.edu.tr/ai-policy.txt)
 Başvuru Formu (https://kvkk.ankara.edu.tr/basvuru-formu/)
 KVKK (https://kvkk.ankara.edu.tr/anasayfa/aydinlatma-metinleri/)

@@ -14,7 +14,7 @@ Eski Başkanlarımız (https://www.cankaya.bel.tr/kurumsal/eski-baskanlarimiz)
 Meclis Çalışma Komisyonları (https://www.cankaya.bel.tr/sayfalar/meclis-calisma-komisyonlari)
 Etik Komisyon Üyeleri (https://www.cankaya.bel.tr/sayfalar/etik-komisyon-uyeleri)
 Belediye İştirakleri
-Çankaya İmar A.Ş. (https://www.cankaya.bel.tr/sayfalar/cankaya-imar-as)
+Çankaya İMAR A.Ş. (https://www.cankaya.bel.tr/sayfalar/cankaya-imar-as)
 Çankaya BELDE A.Ş. (https://www.cankaya.bel.tr/sayfalar/cankaya-belde-as)
 ÇANPAŞ (https://www.cankaya.bel.tr/sayfalar/canpas)
 BELPET (https://www.cankaya.bel.tr/sayfalar/belpet)
@@ -67,7 +67,7 @@ Zabıta: Pazar ve İşyeri Denetimi Detayları görüntüle (https://www.cankaya
 Cenaze Detayları görüntüle (https://www.cankaya.bel.tr/hizmetler/kategoriler/cenaze)
 Duyurular
 expand_more
-Tüm Etkinlikler Detayları görüntüle (https://www.cankaya.bel.tr/uploads/documents/kultur_sanat_aralik2026_1796044359_MNKeII8x.pdf)
+Tüm Etkinlikler Detayları görüntüle (https://www.cankaya.bel.tr/uploads/documents/ocak_2027_kultursanat_1798538356_dA26V7ni.pdf)
 Askıdaki Planlar Detayları görüntüle (https://www.cankaya.bel.tr/arsivler/askidaki-planlar)
 İhaleler Detayları görüntüle (https://www.cankaya.bel.tr/ihaleler)
 Yürürlükteki Stratejik Plan Detayları görüntüle (https://www.cankaya.bel.tr/uploads/documents/CANKAYA_BELEDIYE_STRATEJIK_PLAN_1749735050_INzqyckN.pdf)
@@ -148,7 +148,7 @@ Emlak Beyan Başvuru (https://ebelediye.cankaya.bel.tr/Beyan/EmlakBeyanOlustur/)
 İnşaat Maliyet Değeri Sorgulama (https://ebelediye.cankaya.bel.tr/BinaBirimDegerleri/Index/)
 Sicil Bilgisi Sorgulama (https://ebelediye.cankaya.bel.tr/Sicil/SicilAra/)
 Vergi Ödeme (https://ebelediye.cankaya.bel.tr/Giris/Index/?returnURL=/Borc/Index/)
-Vergi Ödeme ve Hizmet Adresleri (https://www.cankaya.bel.tr/sayfalar/vergi-islemleri-ve-hizmet-adresleri)
+Vergi Ödeme ve Hizmet Adresleri (https://www.cankaya.bel.tr/hizmetler/vergi-odeme-islemleri-ve-hizmet-adresleri)
 BİLGİ EDİNME
 Belediye hizmetleri
 expand_more
@@ -216,7 +216,7 @@ Emlak Beyan Başvuru (https://ebelediye.cankaya.bel.tr/Beyan/EmlakBeyanOlustur/)
 İnşaat Maliyet Değeri Sorgulama (https://ebelediye.cankaya.bel.tr/BinaBirimDegerleri/Index/)
 Sicil Bilgisi Sorgulama (https://ebelediye.cankaya.bel.tr/Sicil/SicilAra/)
 Vergi Ödeme (https://ebelediye.cankaya.bel.tr/Giris/Index/?returnURL=/Borc/Index/)
-Vergi Ödeme ve Hizmet Adresleri (https://www.cankaya.bel.tr/sayfalar/vergi-islemleri-ve-hizmet-adresleri)
+Vergi Ödeme ve Hizmet Adresleri (https://www.cankaya.bel.tr/hizmetler/vergi-odeme-islemleri-ve-hizmet-adresleri)
 BİLGİ EDİNME
 Belediye hizmetleri
 expand_more
@@ -260,22 +260,22 @@ Merkezi
 444 06 01
 0505 167 19 67 (https://wa.me/905051671967)
 İletişim Formu (https://bridge360.cankaya.bel.tr/web-ticket.html?tscf=1)
+Çankaya’da Semt Pazarı Servis Aracı Hizmete Başladı (https://www.cankaya.bel.tr/haberler/cankayada-semt-pazari-servis-araci-hizmete-basladi)
+Çankaya’da Semt Pazarı Servis Aracı Hizmete Başladı
 Kadın Emeği Yılbaşı Pazarı Kuğulu Park’ta (https://www.cankaya.bel.tr/haberler/kadin-emegi-yilbasi-pazari-kugulu-parkta)
 Kadın Emeği Yılbaşı Pazarı Kuğulu Park’ta
 27 Çankaya Evi ile Kentin Dört Bir Yanında Hizmet (https://www.cankaya.bel.tr/haberler/27-cankaya-evi-ile-kentin-dort-bir-yaninda-hizmet)
 27 Çankaya Evi ile Kentin Dört Bir Yanında Hizmet
 Çankaya’da Çocuklar Kütüphanelerde Öğreniyor, Oyunla Gelişiyor (https://www.cankaya.bel.tr/haberler/cankayada-cocuklar-kutuphanelerde-ogreniyor-oyunla-gelisiyor)
 Çankaya’da Çocuklar Kütüphanelerde Öğreniyor, Oyunla Gelişiyor
-Çankaya Belediyesi’nden Kesintisiz Asfalt Hizmeti (https://www.cankaya.bel.tr/haberler/cankaya-belediyesinden-kesintisiz-asfalt-hizmeti)
-Çankaya Belediyesi’nden Kesintisiz Asfalt Hizmeti
 Haberler
 Tüm Haberler (https://www.cankaya.bel.tr/haberler)
 chevron_left
 chevron_right
+Çankaya’da Semt Pazarı Servis Aracı Hizmete Başladı (https://www.cankaya.bel.tr/haberler/cankayada-semt-pazari-servis-araci-hizmete-basladi)
 Kadın Emeği Yılbaşı Pazarı Kuğulu Park’ta (https://www.cankaya.bel.tr/haberler/kadin-emegi-yilbasi-pazari-kugulu-parkta)
 27 Çankaya Evi ile Kentin Dört Bir Yanında Hizmet (https://www.cankaya.bel.tr/haberler/27-cankaya-evi-ile-kentin-dort-bir-yaninda-hizmet)
 Çankaya’da Çocuklar Kütüphanelerde Öğreniyor, Oyunla Gelişiyor (https://www.cankaya.bel.tr/haberler/cankayada-cocuklar-kutuphanelerde-ogreniyor-oyunla-gelisiyor)
-Çankaya Belediyesi’nden Kesintisiz Asfalt Hizmeti (https://www.cankaya.bel.tr/haberler/cankaya-belediyesinden-kesintisiz-asfalt-hizmeti)
 Öne Çıkan Hizmetler
 Çankaya Evleri (https://www.cankaya.bel.tr/cankaya-evleri)
 Kent Rehberi (https://kentrehberi.cankaya.bel.tr/)
@@ -301,9 +301,9 @@ Stratejik Plan (https://www.cankaya.bel.tr/uploads/documents/CANKAYA_BELEDIYE_ST
 Kültür Sanat Etkinlikleri
 Tümünü Gör → (https://www.cankaya.bel.tr/kultur-sanat)
 BİR ŞEHİR KURMAK: ANKARA 1923-1933 18.09.2026 (https://www.cankaya.bel.tr/kultur-sanat/bi-r-sehi-r-kurmak-ankara-1923-1933)
-Okan Koparan - Bir Kıyı Gezintisi 25.11.2026 (https://www.cankaya.bel.tr/kultur-sanat/okan-koparan-bir-kiyi-gezintisi)
 Boyalı Yüzlü Rahipler, Çocuk Keşişler 17.12.2026 (https://www.cankaya.bel.tr/kultur-sanat/boyali-yuzlu-rahipler-cocuk-kesisler)
 BRHD 56. Yıl Büyük Sergisi 19.12.2026 (https://www.cankaya.bel.tr/kultur-sanat/brhd-56-yil-buyuk-sergisi)
+Kürk Mantolu Madonna 04.01.2027 (https://www.cankaya.bel.tr/kultur-sanat/kurk-mantolu-madonna-2)
 Gerçekleşen Projeler
 Planlanan Projeler
 Devam Eden Projeler
@@ -312,6 +312,7 @@ Gerçekleşen Projeler
 Tümünü Gör (https://www.cankaya.bel.tr/projeler)
 Minik Kalpler Bebek Kütüphanesi (https://www.cankaya.bel.tr/projeler/dodurga-bebek-kutuphanesi)
 Seyranbağları Kent Lokantası (https://www.cankaya.bel.tr/projeler/mimar-sinan-mahallesi-kent-lokantasi)
+Çankafe Beşevler Mobil (https://www.cankaya.bel.tr/projeler/cankafe-besevler-mobil)
 İlker - Mürsel Uluç Emekli Lokali (https://www.cankaya.bel.tr/projeler/ilker-mursel-uluc-emekli-lokali)
 Şeker Portakalı Gündüz Bakımevi (Ekolojik Kreş) (https://www.cankaya.bel.tr/projeler/ekolojik-kres)
 Çiğdem Emekli Kampüsü (https://www.cankaya.bel.tr/projeler/cigdem-emekli-lokali)

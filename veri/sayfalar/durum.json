@@ -1,6 +1,6 @@
 {
   "tarih": "2026-12-30",
-  "zaman": "2026-12-30T18:17+03:00",
+  "zaman": "2026-12-30T23:19+03:00",
   "kaynaklar": [
     {
       "ad": "CerModern",
@@ -14,9 +14,8 @@
       "ad": "CSO Ada Ankara konserleri",
       "url": "https://cso.ktb.gov.tr/TR-326525/2026---2027-denizbank-konserleri.html",
       "bolum": "sanat",
-      "dosya": "cso-ada-ankara-konserleri.txt",
-      "hata": null,
-      "kisaltildi": false
+      "dosya": null,
+      "hata": "bağlantı kurulamadı (ConnectionError); tarayıcıyla da açılamadı (Page.goto: net::ERR_CONNECTION_RESET at https://cso.ktb.gov.tr/TR-326525/2026---)"
     },
     {
       "ad": "Devlet Opera ve Balesi programı",

@@ -645,12 +645,6 @@ Route Ankara
 Başlangıç Fiyatı
 ₺750
 Müzik
-Çayyolu Yılbaşı Partisi (https://biletinial.com/tr-tr/muzik/cayyolu-yilbasi-partisi)
-Majesty Of Garden
-31 Aralık
-Başlangıç Fiyatı
-₺3000
-Müzik
 Redd Yılbaşı Özel (https://biletinial.com/tr-tr/muzik/redd-yilbasi-ozel-jj)
 Jolly Joker Ankara
 31 Aralık
@@ -700,6 +694,12 @@ CSO ADA ANKARA Bankkart Mavi Salon
 3 Ocak 2027
 Başlangıç Fiyatı
 ₺550
+Müzik
+Barış Manço Tribute Show (https://biletinial.com/tr-tr/muzik/baris-manco-tribute-show-csoada)
+CSO ADA ANKARA Tarihi Salon
+3 Ocak 2027
+Başlangıç Fiyatı
+₺500
 Tüm etkinlikler yüklendi.
 Oyna
 ✕

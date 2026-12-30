@@ -76,38 +76,6 @@ Tür Seçin
 Konser
 Büyüklere
 Çocuklara
-YENİ YIL KONSERİ
-30.12.2026
-•
-20:00
-İSTANBUL
-AKM TÜRK TELEKOM OPERA SALONU
-Bilet Al (https://biletinial.com/opera-bale/yeni-yil-idob-akm)
-Detay (https://www.operabale.gov.tr/eser/yeni-yil-konseri-186)
-YENİ YIL KONSERİ
-30.12.2026
-•
-20:00
-İZMİR
-BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU
-Bilet Al (https://biletinial.com/opera-bale/yeni-yil-konseri-izdob)
-Detay (https://www.operabale.gov.tr/eser/yeni-yil-konseri-104)
-YENİ YIL KONSERİ
-30.12.2026
-•
-20:00
-ANKARA
-OPERA SAHNESİ
-Bilet Al (https://biletinial.com/opera-bale/yeni-yil-konseri-adob)
-Detay (https://www.operabale.gov.tr/eser/yeni-yil-konseri-538)
-YENİ YIL KONSERİ
-02.01.2027
-•
-20:00
-İSTANBUL
-AKM TÜRK TELEKOM OPERA SALONU
-Bilet Al (https://biletinial.com/opera-bale/yeni-yil-idob-akm)
-Detay (https://www.operabale.gov.tr/eser/yeni-yil-konseri-186)
 FİGARO'NUN DÜĞÜNÜ
 02.01.2027
 •
@@ -116,6 +84,14 @@ FİGARO'NUN DÜĞÜNÜ
 BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU
 Bilet Al (https://biletinial.com/opera-bale/figaronun-dugunu-izmir-dob)
 Detay (https://www.operabale.gov.tr/eser/figaronun-dugunu-252)
+YENİ YIL KONSERİ
+02.01.2027
+•
+20:00
+İSTANBUL
+AKM TÜRK TELEKOM OPERA SALONU
+Bilet Al (https://biletinial.com/opera-bale/yeni-yil-idob-akm)
+Detay (https://www.operabale.gov.tr/eser/yeni-yil-konseri-186)
 AKDENİZ’DE UYANIŞ 1922
 03.01.2027
 •
@@ -164,14 +140,6 @@ MOZART AKŞAMI ''GENÇ YETENEKLER''
 ELHAMRA SAHNESİ
 Bilet Al (https://biletinial.com/tr-tr/opera-bale/mozart-aksami-genc-yetenekler-izmir-dob)
 Detay (https://www.operabale.gov.tr/eser/mozart-aksami-genc-yetenekler-3438)
-FINDIKKIRAN
-05.01.2027
-•
-20:00
-MERSİN
-MERSİN OPERA BÜYÜK SAHNE
-Bilet Al (https://biletinial.com/opera-bale/findikkiran-mersin-dob)
-Detay (https://www.operabale.gov.tr/eser/findikkiran-1409)
 PİNOKYO.EXE
 05.01.2027
 •
@@ -180,6 +148,14 @@ PİNOKYO.EXE
 KADIKÖY BELEDİYESİ SÜREYYA OPERASI
 Bilet Al (https://biletinial.com/opera-bale/pinokyo-istanbul-dob)
 Detay (https://www.operabale.gov.tr/eser/pinokyoexe-3257)
+FINDIKKIRAN
+05.01.2027
+•
+20:00
+MERSİN
+MERSİN OPERA BÜYÜK SAHNE
+Bilet Al (https://biletinial.com/opera-bale/findikkiran-mersin-dob)
+Detay (https://www.operabale.gov.tr/eser/findikkiran-1409)
 OKULUMUZ ORMAN
 06.01.2027
 •
@@ -236,6 +212,30 @@ AFİFE
 AKM TÜRK TELEKOM OPERA SALONU
 Bilet Al (https://biletinial.com/opera-bale/afife-idob-akm)
 Detay (https://www.operabale.gov.tr/eser/afife-1126)
+TEHLİKELİ OYUN-DELİ DUMRUL
+08.01.2027
+•
+20:00
+İSTANBUL
+KADIKÖY BELEDİYESİ SÜREYYA OPERASI
+Bilet Al (https://biletinial.com/opera-bale/tehlikeli-oyun-deli-dumrul-istanbul-dob)
+Detay (https://www.operabale.gov.tr/eser/tehlikeli-oyun-deli-dumrul-3225)
+AZERBAYCAN EZGİLERİYLE BİR AKŞAM
+08.01.2027
+•
+20:00
+MERSİN
+MERSİN KÜLTÜR MERKEZİ ŞEREF SALONU
+Bilet Al (https://biletinial.com/opera-bale/fransiz-ezgileriyle-bir-aksam-mersin-dob)
+Detay (https://www.operabale.gov.tr/eser/azerbaycan-ezgileriyle-bir-aksam-3427)
+OPERALARDAN/OPERETLERE
+08.01.2027
+•
+20:00
+ANKARA
+CSO ADA ANKARA MAVİ SALON
+Bilet Al (https://biletinial.com/opera-bale/8-ocak-konseri-ankara-dob)
+Detay (https://www.operabale.gov.tr/eser/operalardanoperetlere-3435)
 Program
 Program (https://www.operabale.gov.tr/program)
 Festivaller & Yarışmalar
